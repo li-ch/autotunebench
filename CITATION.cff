@@ -11,7 +11,7 @@ authors:
 version: 1.0.0
 date-released: "2026-09-16"
 license: MIT
-repository-code: "https://github.com/REPLACE-WITH-OWNER/autotunebench"
+repository-code: "https://github.com/li-ch/autotunebench"
 abstract: >-
   Measurement infrastructure for trustworthy agent auto-tuning of LLM
   serving engines: an evolutionary propose/build/verify/time/keep loop
