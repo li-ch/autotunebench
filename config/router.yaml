@@ -1,0 +1,26 @@
+# C5 budgets and endpoints. The l4 key is injected into the router process
+# from the macOS Keychain at startup — never written here.
+budgets:
+  per_iteration_usd: {warn: 0.60, hard_stop: 1.00}
+  per_task_usd: {warn: 1.20, hard_stop: 2.40}
+  per_task_llm_queries: 300   # spec C5 MUST: hard cap on LLM calls/task (all tiers)
+  per_session_usd: {hard_stop: 15.00}
+
+routing:
+  # L2: local model via LM Studio's OpenAI-compatible server on this Mac.
+  # `lms server start` brings it up (port 8080); qwen3.6-35b-a3b = MoE, 3B
+  # active params, 30.65 GB — fast decode within the ≤32 GB L2 budget.
+  # Larger local tiers (gpt-oss-120b, qwen3.5-122b) exist if routing needs
+  # a stronger local level in Phase 4.
+  l2_model: {endpoint: "http://localhost:8080/v1", name: "qwen3.6-35b-a3b"}
+  # L4: strong API model for generation/attribution only. Provider since
+  # 2026-09-14 (owner decision): deepseek — OpenAI-compatible endpoint.
+  # Model since 2026-09-14 (owner decision): deepseek-flash (the v4.1
+  # flash tier). Per-model ledger rates live in router/route.py
+  # L4_MODEL_RATES (deepseek-flash and deepseek-v4-pro verified
+  # 2026-09-15 against api-docs.deepseek.com, peak basis). Key loads from
+  # DEEPSEEK_API_KEY or the gitignored ./deepseek_key file.
+  # D1 (2026-09-15): override the model per-run WITHOUT editing this file
+  # via env AR_L4_MODEL (e.g. AR_L4_MODEL=deepseek-v4-pro) — unset means
+  # this config value (default behavior unchanged).
+  l4_model: {provider: "deepseek", name: "deepseek-flash"}

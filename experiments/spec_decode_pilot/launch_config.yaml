@@ -1,0 +1,5 @@
+# Current pilot launch configuration (the tuning surface; candidates patch
+# this file — G1 whitelist is exactly this path for the pilot).
+spec_method: none
+spec_tokens: 4
+max_num_seqs: 32

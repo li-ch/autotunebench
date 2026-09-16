@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.ruff_cache/
+
+# Runtime state — regenerated locally, never shipped
+pdb/variants.db
+pdb/artifacts/
+pdb/backups/
+router/ledger/
+checkpoints/
+**/out/
+results/
+
+# KernelBench L1 evidence files stay tracked despite the blanket rule above
+!experiments/kernelbench_l1/results/
+experiments/kernelbench_l1/results/*
+!experiments/kernelbench_l1/results/l1_run.json
+!experiments/kernelbench_l1/results/TABLE.md
+!experiments/kernelbench_l1/results/README.md
+
+# Held-out workloads never enter git (spec C6: agent-invisible)
+experiments/**/workload/_heldout*
+eval/
+
+# Secrets never enter the repo
+deepseek_key
+.env
+
+.DS_Store
+.playwright-mcp/

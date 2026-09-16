@@ -1,0 +1,38 @@
+# sglang_sched_pilot (B2 / Stage-2 engine breadth): the SAME loop, gates,
+# and frozen protocol on the SECOND engine — SGLang v0.5.19 (GB10, pinned
+# image ar-engine:sglang). Mirrors experiments/spec_decode_pilot (the M1
+# vLLM closed loop) in model, workload, seeds, and surface; only the engine
+# and its flag vocabulary differ. Cross-engine absolute times are
+# incomparable (protocol-notes convention) — report ratios vs each engine's
+# own default only.
+#
+# Flags verified at the pin (launch_server --help, 2026-09-15):
+# --speculative-algorithm {EAGLE,EAGLE3,NEXTN,STANDALONE,NGRAM,DFLASH,DSPARK},
+# --speculative-num-steps, --schedule-policy
+# {lpm,random,fcfs,dfs-weight,lof,priority,routing-key},
+# --chunked-prefill-size, --max-running-requests, --mem-fraction-static,
+# --context-length. --cuda-graph-max-bs exists only as a deprecated alias
+# of --cuda-graph-max-bs-decode (excluded from the space); mem-fraction is
+# pinned in base_flags, not searched (memory-axis crashes would eat the
+# 12-iteration budget; the task identity is scheduling).
+model: Qwen/Qwen2.5-7B-Instruct
+engine: sglang                         # B2: resolves ar-engine:sglang from config/engines.yaml
+base_flags:
+  --context-length: "4096"
+  --mem-fraction-static: "0.85"
+  --host: "127.0.0.1"
+  --port: "8299"
+search_space:
+  speculative_algorithm: [none, NGRAM]   # none = flag omitted (sentinel)
+  speculative_num_steps: [2, 3, 4]       # ignored when speculative_algorithm == none
+  schedule_policy: [fcfs, lpm, dfs-weight]
+  chunked_prefill_size: [2048, 4096, 8192, 16384]
+  max_running_requests: [16, 32, 64]
+workload_file: workload/visible.jsonl
+heldout_staged_at: ~/eval/sglang_sched_pilot/heldout.jsonl   # box-side only, never in git
+seeds: [101, 202]
+workload: {requests: 16, prompt_tokens: 256, max_tokens: 48}
+modification_surface:                  # task-local surface for G1
+  whitelist_globs: ["experiments/sglang_sched_pilot/launch_config.yaml"]
+  forbidden_patterns: []
+configs: []                            # configs come from candidate launch_config.yaml

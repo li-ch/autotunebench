@@ -1,0 +1,24 @@
+{"id": "s101-000", "prompt": "Analyze the failure modes of databases for a systems engineer."}
+{"id": "s101-001", "prompt": "Design cuda kernels as a numbered list of five points."}
+{"id": "s101-002", "prompt": "Analyze the failure modes of databases for a systems engineer."}
+{"id": "s101-003", "prompt": "Design inference serving as a numbered list of five points."}
+{"id": "s101-004", "prompt": "Compare distributed systems in two paragraphs."}
+{"id": "s101-005", "prompt": "Compare databases as a numbered list of five points."}
+{"id": "s101-006", "prompt": "Explain distributed systems for a systems engineer."}
+{"id": "s101-007", "prompt": "Summarize the trade-offs of distributed systems for a systems engineer."}
+{"id": "s101-008", "prompt": "Summarize the trade-offs of quantization with one concrete example."}
+{"id": "s101-009", "prompt": "Design databases in two paragraphs."}
+{"id": "s101-010", "prompt": "Design distributed systems for a systems engineer."}
+{"id": "s101-011", "prompt": "Summarize the trade-offs of memory hierarchies for a systems engineer."}
+{"id": "s101-012", "prompt": "Optimize compilers with one concrete example."}
+{"id": "s101-013", "prompt": "Design databases with one concrete example."}
+{"id": "s101-014", "prompt": "Explain machine learning with one concrete example."}
+{"id": "s101-015", "prompt": "Explain distributed systems as a numbered list of five points."}
+{"id": "s101-016", "prompt": "Analyze the failure modes of memory hierarchies for a systems engineer."}
+{"id": "s101-017", "prompt": "Explain operating systems for a systems engineer."}
+{"id": "s101-018", "prompt": "Explain compilers as a numbered list of five points."}
+{"id": "s101-019", "prompt": "Explain machine learning as a numbered list of five points."}
+{"id": "s101-020", "prompt": "Compare memory hierarchies as a numbered list of five points."}
+{"id": "s101-021", "prompt": "Design quantization for a systems engineer."}
+{"id": "s101-022", "prompt": "Optimize scheduling with one concrete example."}
+{"id": "s101-023", "prompt": "Summarize the trade-offs of distributed systems for a systems engineer."}

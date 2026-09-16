@@ -1,0 +1,14 @@
+# mingpt_gelu_tune — P1 A/B task (port of KernelBench L1 88_MinGPTNewGelu;
+# shapes verbatim from the upstream get_inputs: batch_size=8192, dim=8192).
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[8192, 8192]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/mingpt_gelu_tune/task.py"]
+  forbidden_patterns: []

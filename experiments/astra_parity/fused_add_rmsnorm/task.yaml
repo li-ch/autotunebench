@@ -1,0 +1,42 @@
+# astra_parity task — fused_add_rmsnorm (SGLang: sgl_kernel.fused_add_rmsnorm)
+# Astra paper: arXiv:2509.07506v2, Table 2 (Section 5.1) + Table 4
+# (Section 6.1) + Section 5.3/Figure 3; repo test/rms/ of
+# Anjiang-Wei/Astra (rmsnorm_test.py shapes and protocol).
+entry: candidate.py
+reference_entry: reference.py
+kernel_paper_name: fused_add_rmsnorm
+kernel_sgl_name: fused_add_rmsnorm
+kind: kernel
+timebox_s: 300
+shapes:  # (batch, hidden), verbatim from rmsnorm_test.py
+  - [128, 4096]
+  - [256, 4096]
+  - [1024, 4096]
+  - [2048, 8192]
+  - [128, 11008]
+  - [256, 13824]
+  - [512, 14336]
+  - [1024, 8192]
+dtypes: [fp32]             # Astra's rms bench ran fp32 end to end
+atol: 1.0e-6               # Astra rms tolerance (1e-5, 1e-6)
+rtol: 1.0e-5
+eps: 1.0e-5
+timing:
+  warmup: 20
+  iters: 100
+  method: cuda_events
+astra_reported:
+  table2_speedup: 1.25      # 41.3 -> 33.1 us (Section 5.1)
+  hardware: NVIDIA H100
+  per_shape:                # Table 4 (Section 6.1)
+    - {shape: [256, 4096], speedup: 1.33}
+    - {shape: [1024, 4096], speedup: 1.20}
+    - {shape: [128, 11008], speedup: 1.28}
+    - {shape: [512, 14336], speedup: 1.07}
+semantic_delta: candidate_updates_input_only  # stock also updates residual; see README
+modification_surface:
+  whitelist_globs:
+    - "experiments/astra_parity/fused_add_rmsnorm/candidate.cu"
+    - "experiments/astra_parity/fused_add_rmsnorm/candidate.py"
+  forbidden_patterns:
+    - "torch\\.(matmul|mm|bmm|einsum)\\("

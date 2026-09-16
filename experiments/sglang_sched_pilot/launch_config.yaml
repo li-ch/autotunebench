@@ -1,0 +1,11 @@
+# sglang_sched_pilot base launch configuration (the tuning surface; B2).
+# Candidates patch this file — the G1 whitelist is exactly this path.
+# Base values = the server's out-of-box behavior at this pin: schedule_policy
+# fcfs is the parser default; the auto-derived values actually resolved on
+# GB10 (chunked prefill, cuda-graph bs) are recorded in the B2 report from
+# the smoke boot log. speculative_algorithm: none = flag omitted.
+speculative_algorithm: none
+speculative_num_steps: 2
+schedule_policy: fcfs
+chunked_prefill_size: 8192
+max_running_requests: 32

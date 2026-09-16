@@ -1,0 +1,39 @@
+[project]
+name = "autoresearch"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6", "jsonschema>=4", "ar-orchestrator"]
+
+[tool.uv.sources]
+ar-orchestrator = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pytest-timeout>=2", "torch>=2"]
+
+[tool.uv.workspace]
+members = ["orchestrator", "sandbox", "harness", "asi", "router", "gates", "pdb"]
+
+[tool.uv]
+# Components are deployed per-device; the root venv is the Mac-side dev/test env.
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = ["engines", "agents/vendor", ".venv", "worktrees", "plans", "checkpoints",
+    # vendored KernelBench tasks: verbatim upstream copies (MIT), never
+    # reformatted or linted — provenance in kernelbench_tasks/README.md
+    "experiments/kernelbench_l1/kernelbench_tasks",
+    # agent-generated candidate kernels (search-loop artifacts, part of the
+    # audit trail; not hand-maintained source)
+    "experiments/kernelbench_l1/candidates"]
+
+[tool.ruff.lint]
+# PLW1510: subprocess.run without check= — this codebase deliberately inspects
+# return codes (git/docker exit codes carry meaning); check= would add noise.
+ignore = ["PLW1510"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "gates", "sandbox", "harness", "pdb", "router", "orchestrator", "asi", "agents/tests"]
+pythonpath = ["."]
+norecursedirs = ["engines", "agents", ".venv", "worktrees", "checkpoints"]

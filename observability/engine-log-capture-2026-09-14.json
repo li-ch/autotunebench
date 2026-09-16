@@ -1,0 +1,30 @@
+{
+ "a": {
+  "phase": "a",
+  "flags": {
+   "--max-model-len": "4096",
+   "--gpu-memory-utilization": "0.85",
+   "--spec-method": "ngram",
+   "--spec-tokens": "4",
+   "--max-num-seqs": "32"
+  },
+  "errors": [],
+  "burst_errors": [],
+  "seq_tokens_out": 186,
+  "acceptance_probe": null,
+  "wall_s": 313.7,
+  "log_bytes": 30632
+ },
+ "b": {
+  "phase": "b",
+  "flags": {
+   "--max-model-len": "4096",
+   "--gpu-memory-utilization": "0.30",
+   "--max-num-seqs": "64"
+  },
+  "errors": [],
+  "burst_errors": [],
+  "wall_s": 185.0,
+  "log_bytes": 26448
+ }
+}

@@ -1,0 +1,14 @@
+# C2 candidate eval image: the environment every tuned candidate runs in.
+# Kept minimal — trust properties come from the runner's docker flags
+# (--network=none, nobody, read-only rootfs, cap-drop ALL), not from here.
+# No ENTRYPOINT: eval entries are passed as argv by the runner. Shell
+# commands (probes) must invoke `bash -c` explicitly.
+FROM nvcr.io/nvidia/pytorch:25.09-py3
+ENTRYPOINT []
+WORKDIR /workspace
+COPY harness/ /opt/ar/harness/
+ENV PYTHONPATH=/opt/ar
+# nobody(65534) has no writable home; Triton/XDG caches must go to /tmp
+# (the runner mounts /tmp as a size-bounded tmpfs).
+ENV TRITON_CACHE_DIR=/tmp/triton/cache
+ENV XDG_CACHE_HOME=/tmp/xdg-cache

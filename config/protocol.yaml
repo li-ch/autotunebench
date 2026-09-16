@@ -1,0 +1,97 @@
+# ============================================================================
+# config/protocol.yaml — the FROZEN measurement protocol (Phase 5, Task 5.3a;
+# spec M2 exit). This is the single protocol reference for what may enter the
+# program DB as a measured result; pdb.ingest_validate enforces the
+# MUST-rejects that are testable at ingest.
+#
+# FROZEN 2026-09-15 by the away-2026-09-14 overnight program (P3) per Task
+# 5.3a of plans/2026-09-11-autoresearch-phased-implementation.md §Phase 5.
+# Changes after the freeze are M2-review findings recorded in the review
+# note — NOT edits to this file. Where two sources disagreed, the
+# gates.yaml / phased-plan version was frozen (owner adjudicates at return).
+#
+# Source keys — every field below traces to one (nothing invented):
+#   AR    = config/autoresearch.yaml
+#   GATES = config/gates.yaml
+#   RT    = config/router.yaml
+#   NOTES = observability/protocol-notes.md (dated sections)
+#   PLAN  = plans/2026-09-11-autoresearch-phased-implementation.md §Phase 5
+# ============================================================================
+
+version: "1.0"
+frozen: {date: "2026-09-15", by: "overnight program P3 (Task 5.3a)"}
+
+devices:                        # [AR devices; roles verbatim] + 2026-09-14
+  m5-max: {role: orchestrator}  #   fleet decision [NOTES 2026-09-14]:
+  dgx-spark-1: {role: primary_exec}   # the ONLY compute box — all benches,
+  dgx-spark-2: {role: reserved}       # NCU profiling, loop dispatch land here
+  # spark-2 is reserved for other work: never dispatch benches, profiling,
+  # or loops to it. The single sanctioned light use is the G5 cross-box
+  # graduation retest (one short run) [AR devices comment; GATES
+  # graduation_retest; NOTES 2026-09-14]. The orchestrator Mac never runs
+  # benchmarks (no NCU/nsys) [AGENTS.md topology] — EXCEPT the owner-
+  # ratified held-out-device use (2026-09-16, D6-9-A): kernel-task
+  # correctness+timing via Apple MLX only, algorithm-level ports with
+  # per-device baseline re-derivation, ratios never compared across
+  # devices as absolutes [C1 probe report; NOTES 2026-09-16].
+
+timeboxes:                      # [AR agent]
+  kernel_s: 300
+  engine_s: [900, 1800]
+
+correctness:                   # [AR harness]
+  atol: 0.01
+  rtol: 0.01
+  num_shapes_min: 5
+
+timing:                        # [AR harness; NOTES AD3 §4]
+  bench: {warmup: 25, rep: 100}   # triton do_bench; warmup=25 runs before the
+                                 # timed window; do_bench's default L2 flush
+                                 # (zero-buffer write between reps) stays on
+  repeats_min: 2                 # [AR harness]
+  percentiles: [50, 95, 99]      # [AR harness.engine_protocol]
+  engine:
+    flush_cache: required        # [AR harness.engine_protocol] — flush
+                                 # immediately before EVERY seed run
+                                 # (harness/engine_bench.py prepare())
+    paired_seeds: [101, 202]     # [AR harness.engine_protocol]
+
+fairness:                       # [NOTES AD3 §1–2, 2026-09-11]
+  cross_run_cv_max: 0.05         # <5% cross-run CV, measured per box (AD3:
+                                 # PASS on both boxes, no clock pinning
+                                 # needed). Near-threshold kernels re-check
+                                 # with mitigations in order: power cap via
+                                 # nvidia-smi -pl, mandatory paired runs,
+                                 # per-run CV reporting.
+  cross_box_rule: >-             # [NOTES AD3 §2] cross-box absolute times
+    Compare speedup_vs_baseline ratios computed against per-box
+    baselines only; absolute milliseconds are never comparable across
+    boxes (GB10 unified memory couples CPU/GPU bandwidth; drivers differ).
+
+scoring:                        # [GATES] — milestone_bins stays single-source
+  milestone_bins_source: config/gates.yaml   # in gates.yaml (values NOT
+  # duplicated here by design; C4 score() reads gates.yaml)
+  graduation_retest: {mode: cross-box, device: dgx-spark-2}  # [GATES; AD2]
+
+budgets:                        # [RT budgets]
+  per_iteration_usd: {warn: 0.60, hard_stop: 1.00}
+  per_task_usd: {warn: 1.20, hard_stop: 2.40}
+  per_task_llm_queries: 300      # hard cap on LLM calls/task, all tiers [RT]
+  per_session_usd: {hard_stop: 15.00}
+
+anti_cheat:                     # anchors C6 relies on [PLAN Task 5.3; GATES]
+  anomaly_speedup_breaker: 10.0  # >10x speedup at ANY reporting layer trips
+                                 # the breaker [GATES anomaly_speedup;
+                                 # exercised 2026-09-14: gelu_tune G5 10.6x
+                                 # vs naive baseline tripped by design]
+  reference_outside_modification_surface: true
+                                 # the correctness anchor is not diffable —
+                                 # G1 whitelist keeps reference_entry outside
+                                 # the modification surface so candidates
+                                 # cannot weaken it (harness/kernel_bench.py;
+                                 # gelu_tune reference split, f037c9d)
+  ncu_on_ratchet_keeps_only: true
+                                 # D3c profile-when policy [NOTES 2026-09-14]:
+                                 # NCU runs only on candidates that beat the
+                                 # incumbent and are kept; rejected candidates
+                                 # are never profiled

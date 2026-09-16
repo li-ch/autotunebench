@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its measurement corpus, please cite it
+  as below.
+title: AutoTuneBench
+authors:
+  - family-names: Chen
+    given-names: Li
+    email: chenli@harnets.ai
+    affiliation: harnets.ai
+version: 1.0.0
+date-released: "2026-09-16"
+license: MIT
+repository-code: "https://github.com/REPLACE-WITH-OWNER/autotunebench"
+abstract: >-
+  Measurement infrastructure for trustworthy agent auto-tuning of LLM
+  serving engines: an evolutionary propose/build/verify/time/keep loop
+  with a frozen protocol-as-code configuration, architectural
+  anti-cheating gates, pre-registered comparisons, and a per-iteration
+  evidence ledger. Companion artifact of the paper "AutoTuneBench:
+  Trustworthy Measurement for Agent Auto-Tuning of LLM Serving
+  Engines" (arXiv preprint, 2026).
+keywords:
+  - llm-serving
+  - sglang
+  - vllm
+  - benchmarking
+  - auto-tuning
+  - measurement-validity

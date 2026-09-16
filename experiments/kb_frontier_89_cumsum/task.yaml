@@ -1,0 +1,18 @@
+# kb_frontier_89_cumsum — P2 frontier ladder rank 7: seed the search
+# loop at the L1 pass@1 winner (1.0881x,
+# cand p50 39.3057 ms, quoted from
+# experiments/kernelbench_l1/results/l1_run.json) and test whether
+# iterative search pushes beyond single-shot. Shapes verbatim from the
+# upstream get_inputs: batch_size=32768, input_shape=(32768,), dim=1.
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[32768, 32768]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/kb_frontier_89_cumsum/task.py"]
+  forbidden_patterns: []

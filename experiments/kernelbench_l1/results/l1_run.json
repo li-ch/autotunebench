@@ -1,0 +1,791 @@
+{
+ "total": 100,
+ "correct": 53,
+ "correctness_rate": 0.53,
+ "median_speedup": 1.0005,
+ "rows": [
+  {
+   "task": "100_HingeLoss",
+   "correct": false,
+   "reason": "timeout/crash rc=1: s/module.py\", line 399, in _forward_unimplemented\n    raise NotImplementedError(\nNotImplementedError: Module [Model] is missing the required \"forward\" function\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "10_3D_tensor_matrix_multiplication",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0118,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 1.2449,
+   "cand_p50_ms": 1.2304
+  },
+  {
+   "task": "11_4D_tensor_matrix_multiplication",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0167,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 20.1488,
+   "cand_p50_ms": 19.8182
+  },
+  {
+   "task": "12_Matmul_with_diagonal_matrices_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.5115,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 0.6344,
+   "cand_p50_ms": 1.2404
+  },
+  {
+   "task": "13_Matmul_for_symmetric_matrices",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.009,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 3.664,
+   "cand_p50_ms": 3.6314
+  },
+  {
+   "task": "14_Matmul_for_upper_triangular_matrices",
+   "correct": false,
+   "reason": "timeout/crash rc=1: gular_matrices.py\", line 15, in forward\n    upper_tri_matmul_kernel[grid](\n    ^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'upper_tri_matmul_kernel' is not defined\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "15_Matmul_for_lower_triangular_matrices",
+   "correct": false,
+   "reason": "timeout/crash rc=1: \ntriton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "16_Matmul_with_transposed_A",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9904,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 3.3582,
+   "cand_p50_ms": 3.3909
+  },
+  {
+   "task": "17_Matmul_with_transposed_B",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.34,
+   "max_abs_err": 8.2802734375,
+   "eager_p50_ms": 5.1549,
+   "cand_p50_ms": 3.8469
+  },
+  {
+   "task": "18_Matmul_with_transposed_both",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0199,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 3.7667,
+   "cand_p50_ms": 3.6931
+  },
+  {
+   "task": "19_ReLU",
+   "correct": true,
+   "reason": "",
+   "speedup": 61103.3975,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 57.0522,
+   "cand_p50_ms": 0.0009
+  },
+  {
+   "task": "1_Square_matrix_multiplication_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9861,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 3.5227,
+   "cand_p50_ms": 3.5722
+  },
+  {
+   "task": "20_LeakyReLU",
+   "correct": true,
+   "reason": "",
+   "speedup": 61241.4396,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 57.0737,
+   "cand_p50_ms": 0.0009
+  },
+  {
+   "task": "21_Sigmoid",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9836,
+   "max_abs_err": 1.1920928955078125e-07,
+   "eager_p50_ms": 56.5279,
+   "cand_p50_ms": 57.471
+  },
+  {
+   "task": "22_Tanh",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0,
+   "max_abs_err": 7.152557373046875e-06,
+   "eager_p50_ms": 56.5555,
+   "cand_p50_ms": 56.5576
+  },
+  {
+   "task": "23_Softmax",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.3026,
+   "max_abs_err": 2.7284841053187847e-12,
+   "eager_p50_ms": 112.783,
+   "cand_p50_ms": 86.5833
+  },
+  {
+   "task": "24_LogSoftmax",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.2824,
+   "max_abs_err": 1.9073486328125e-06,
+   "eager_p50_ms": 113.2249,
+   "cand_p50_ms": 88.2934
+  },
+  {
+   "task": "25_Swish",
+   "correct": true,
+   "reason": "",
+   "speedup": 2.4874,
+   "max_abs_err": 5.960464477539063e-08,
+   "eager_p50_ms": 140.6729,
+   "cand_p50_ms": 56.5545
+  },
+  {
+   "task": "26_GELU_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9985,
+   "max_abs_err": 0.00015282630920410156,
+   "eager_p50_ms": 56.411,
+   "cand_p50_ms": 56.4973
+  },
+  {
+   "task": "27_SELU_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.4879,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 56.6589,
+   "cand_p50_ms": 116.1211
+  },
+  {
+   "task": "28_HardSigmoid",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0008,
+   "max_abs_err": 5.960464477539063e-08,
+   "eager_p50_ms": 56.6487,
+   "cand_p50_ms": 56.6038
+  },
+  {
+   "task": "29_Softplus",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9892,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 56.6395,
+   "cand_p50_ms": 57.2601
+  },
+  {
+   "task": "2_Standard_matrix_multiplication_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9557,
+   "max_abs_err": 8.292724609375,
+   "eager_p50_ms": 3.921,
+   "cand_p50_ms": 4.1028
+  },
+  {
+   "task": "30_Softsign",
+   "correct": true,
+   "reason": "",
+   "speedup": 3.4292,
+   "max_abs_err": 5.960464477539063e-08,
+   "eager_p50_ms": 196.6949,
+   "cand_p50_ms": 57.3583
+  },
+  {
+   "task": "31_ELU",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0001,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 56.6405,
+   "cand_p50_ms": 56.6374
+  },
+  {
+   "task": "32_HardTanh",
+   "correct": false,
+   "reason": "timeout/crash rc=1: range(0, BLOCK_SIZE)\n    mask = offsets < n_elements\n    x = tl.load(x_ptr + offsets, mask=mask, eviction_policy='evict_first', cache_modifier='.cs')\n        ^\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "33_BatchNorm",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.6464,
+   "max_abs_err": 3.0994415283203125e-06,
+   "eager_p50_ms": 61.6878,
+   "cand_p50_ms": 95.4298
+  },
+  {
+   "task": "34_InstanceNorm",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9978,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 107.0981,
+   "cand_p50_ms": 107.3347
+  },
+  {
+   "task": "35_GroupNorm_",
+   "correct": false,
+   "reason": "timeout/crash rc=1: s/35_GroupNorm_.py\", line 18, in forward\n    return self._compiled_forward(x)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'NoneType' object is not callable\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "36_RMSNorm_",
+   "correct": true,
+   "reason": "",
+   "speedup": 2.4681,
+   "max_abs_err": 5.960464477539062e-07,
+   "eager_p50_ms": 171.5321,
+   "cand_p50_ms": 69.4999
+  },
+  {
+   "task": "37_FrobeniusNorm_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.6036,
+   "max_abs_err": 3.637978807091713e-12,
+   "eager_p50_ms": 100.7255,
+   "cand_p50_ms": 166.864
+  },
+  {
+   "task": "38_L1Norm_",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0038,
+   "max_abs_err": 3.5762786865234375e-07,
+   "eager_p50_ms": 194.6099,
+   "cand_p50_ms": 193.8676
+  },
+  {
+   "task": "39_L2Norm_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.8571,
+   "max_abs_err": 1.862645149230957e-09,
+   "eager_p50_ms": 118.4499,
+   "cand_p50_ms": 138.1992
+  },
+  {
+   "task": "3_Batched_matrix_multiplication",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.4255,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 9.1828,
+   "cand_p50_ms": 21.581
+  },
+  {
+   "task": "40_LayerNorm",
+   "correct": false,
+   "reason": "timeout/crash rc=1: in forward\n    _ln_partial_reduce[grid1](x_flat, sum_buf, sumsq_buf, M, BLOCK=BLOCK)\n    ^^^^^^^^^^^^^^^^^^\nNameError: name '_ln_partial_reduce' is not defined\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "41_Max_Pooling_1D",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.9752,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 60.6361,
+   "cand_p50_ms": 30.6988
+  },
+  {
+   "task": "42_Max_Pooling_2D",
+   "correct": false,
+   "reason": "no candidate generated",
+   "speedup": 0.0
+  },
+  {
+   "task": "43_Max_Pooling_3D",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9916,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 26.1201,
+   "cand_p50_ms": 26.3412
+  },
+  {
+   "task": "44_Average_Pooling_1D",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.5833,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 22.8156,
+   "cand_p50_ms": 39.1115
+  },
+  {
+   "task": "45_Average_Pooling_2D",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0006,
+   "max_abs_err": 4.76837158203125e-07,
+   "eager_p50_ms": 89.3359,
+   "cand_p50_ms": 89.2813
+  },
+  {
+   "task": "46_Average_Pooling_3D",
+   "correct": false,
+   "reason": "timeout/crash rc=1: s/module.py\", line 399, in _forward_unimplemented\n    raise NotImplementedError(\nNotImplementedError: Module [Model] is missing the required \"forward\" function\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "47_Sum_reduction_over_a_dimension",
+   "correct": false,
+   "reason": "no candidate generated",
+   "speedup": 0.0
+  },
+  {
+   "task": "48_Mean_reduction_over_a_dimension",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0005,
+   "max_abs_err": 7.152557373046875e-07,
+   "eager_p50_ms": 46.4849,
+   "cand_p50_ms": 46.4636
+  },
+  {
+   "task": "49_Max_reduction_over_a_dimension",
+   "correct": false,
+   "reason": "no candidate generated",
+   "speedup": 0.0
+  },
+  {
+   "task": "4_Matrix_vector_multiplication_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9991,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 36.0801,
+   "cand_p50_ms": 36.1139
+  },
+  {
+   "task": "50_conv_standard_2D__square_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.2556495666503906
+  },
+  {
+   "task": "51_Argmax_over_a_dimension",
+   "correct": false,
+   "reason": "timeout/crash rc=1: ernel[grid](x, out, B, I, J, x.stride(0), x.stride(1), x.stride(2), BLOCK_J=BLOCK_J)\n    ^^^^^^^^^^^^^^^^^^\nNameError: name 'argmax_dim1_kernel' is not defined\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "52_Argmin_over_a_dimension",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9685,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 46.3307,
+   "cand_p50_ms": 47.8362
+  },
+  {
+   "task": "53_Min_reduction_over_a_dimension",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9941,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 46.1198,
+   "cand_p50_ms": 46.3952
+  },
+  {
+   "task": "54_conv_standard_3D__square_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.2285547256469727
+  },
+  {
+   "task": "55_conv_standard_2D__asymmetric_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.568648338317871
+  },
+  {
+   "task": "56_conv_standard_2D__asymmetric_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.864579677581787
+  },
+  {
+   "task": "57_conv_transposed_2D__square_input__square_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Input type (torch.cuda.FloatTensor) and weight type (torch.FloatTensor) should be the same\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "58_conv_transposed_3D__asymmetric_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.352691173553467
+  },
+  {
+   "task": "59_conv_standard_3D__asymmetric_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.065373182296753
+  },
+  {
+   "task": "5_Matrix_scalar_multiplication",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9996,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 37.719,
+   "cand_p50_ms": 37.7329
+  },
+  {
+   "task": "60_conv_standard_3D__square_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.223222255706787
+  },
+  {
+   "task": "61_conv_transposed_3D__square_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.1671130657196045
+  },
+  {
+   "task": "62_conv_standard_2D__square_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1: \"/workspace/candidates/62_conv_standard_2D__square_input__asymmetric_kernel.py\", line 4\n    def __init__(...):\n                 ^^^\nSyntaxError: invalid syntax\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "63_conv_standard_2D__square_input__square_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1: ile \"/workspace/candidates/63_conv_standard_2D__square_input__square_kernel.py\", line 4\n    def __init__(...):\n                 ^^^\nSyntaxError: invalid syntax\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "64_conv_transposed_1D",
+   "correct": false,
+   "reason": "timeout/crash rc=1:                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\nTypeError: unsupported operand type(s) for -: 'tuple' and 'int'\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "65_conv_transposed_2D__square_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.566645622253418
+  },
+  {
+   "task": "66_conv_standard_3D__asymmetric_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.3335793018341064
+  },
+  {
+   "task": "67_conv_standard_1D",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.841459274291992
+  },
+  {
+   "task": "68_conv_transposed_3D__square_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.5285592079162598
+  },
+  {
+   "task": "69_conv_transposed_2D__asymmetric_input__asymmetric_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1:                         ^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: ConvTranspose2d.__init__() missing 2 required positional arguments: 'out_channels' and 'kernel_size'\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "6_Matmul_with_large_K_dimension_",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0091,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 4.8381,
+   "cand_p50_ms": 4.7945
+  },
+  {
+   "task": "70_conv_transposed_3D__asymmetric_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.7946038246154785
+  },
+  {
+   "task": "71_conv_transposed_2D__asymmetric_input__square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.14201283454895
+  },
+  {
+   "task": "72_conv_transposed_3D_asymmetric_input_asymmetric_kernel___strided_padded_grouped_",
+   "correct": false,
+   "reason": "timeout/crash rc=1: D_asymmetric_input_asymmetric_kernel___strided_padded_grouped_.py\", line 10\n    def __init__(self, ...):\n                       ^^^\nSyntaxError: invalid syntax\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "73_conv_transposed_3D_asymmetric_input_square_kernel__strided_padded__grouped",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.1243937015533447
+  },
+  {
+   "task": "74_conv_transposed_1D_dilated",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.5207297801971436
+  },
+  {
+   "task": "75_conv_transposed_2D_asymmetric_input_asymmetric_kernel_strided__grouped____padded____dilated__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 0.8924931287765503
+  },
+  {
+   "task": "76_conv_standard_1D_dilated_strided__",
+   "correct": false,
+   "reason": "no candidate generated",
+   "speedup": 0.0
+  },
+  {
+   "task": "77_conv_transposed_3D_square_input_square_kernel___padded____dilated____strided__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.4261717796325684
+  },
+  {
+   "task": "78_conv_transposed_2D_asymmetric_input_asymmetric_kernel___padded__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.290365219116211
+  },
+  {
+   "task": "79_conv_transposed_1D_asymmetric_input_square_kernel___padded____strided____dilated__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.6534935235977173
+  },
+  {
+   "task": "7_Matmul_with_small_K_dimension_",
+   "correct": false,
+   "reason": "timeout/crash rc=1: \ntriton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "80_conv_standard_2D_square_input_asymmetric_kernel___dilated____padded__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.437749147415161
+  },
+  {
+   "task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 0.5660682916641235
+  },
+  {
+   "task": "82_conv_depthwise_2D_square_input_square_kernel",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 2.4553723335266113
+  },
+  {
+   "task": "83_conv_depthwise_2D_square_input_asymmetric_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1: , self.conv2d.weight, self.conv2d.bias, self.kernel_size)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'fast_depthwise_vertical_conv' is not defined\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "84_conv_depthwise_2D_asymmetric_input_square_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1:  \"/workspace/candidates/84_conv_depthwise_2D_asymmetric_input_square_kernel.py\", line 4\n    def __init__(...):\n                 ^^^\nSyntaxError: invalid syntax\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "85_conv_depthwise_2D_asymmetric_input_asymmetric_kernel",
+   "correct": false,
+   "reason": "timeout/crash rc=1: orkspace/candidates/85_conv_depthwise_2D_asymmetric_input_asymmetric_kernel.py\", line 4\n    def __init__(...):\n                 ^^^\nSyntaxError: invalid syntax\n",
+   "speedup": 0.0
+  },
+  {
+   "task": "86_conv_depthwise_separable_2D",
+   "correct": false,
+   "reason": "",
+   "speedup": 0.0,
+   "max_abs_err": 1.5980453491210938
+  },
+  {
+   "task": "87_conv_pointwise_2D",
+   "correct": false,
+   "reason": "no candidate generated",
+   "speedup": 0.0
+  },
+  {
+   "task": "88_MinGPTNewGelu",
+   "correct": true,
+   "reason": "",
+   "speedup": 8.995,
+   "max_abs_err": 1.1920928955078125e-07,
+   "eager_p50_ms": 22.5054,
+   "cand_p50_ms": 2.502
+  },
+  {
+   "task": "89_cumsum",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0881,
+   "max_abs_err": 0.0751953125,
+   "eager_p50_ms": 42.7694,
+   "cand_p50_ms": 39.3057
+  },
+  {
+   "task": "8_Matmul_with_irregular_shapes_",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0021,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 9.0125,
+   "cand_p50_ms": 8.9935
+  },
+  {
+   "task": "90_cumprod",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.106,
+   "max_abs_err": 5.960464477539063e-08,
+   "eager_p50_ms": 42.8201,
+   "cand_p50_ms": 38.7169
+  },
+  {
+   "task": "91_cumsum_reverse",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.999,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 116.3295,
+   "cand_p50_ms": 116.4421
+  },
+  {
+   "task": "92_cumsum_exclusive",
+   "correct": true,
+   "reason": "",
+   "speedup": 3.3183,
+   "max_abs_err": 0.072265625,
+   "eager_p50_ms": 130.5703,
+   "cand_p50_ms": 39.3487
+  },
+  {
+   "task": "93_masked_cumsum",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.9748,
+   "max_abs_err": 0.037109375,
+   "eager_p50_ms": 87.3923,
+   "cand_p50_ms": 44.2547
+  },
+  {
+   "task": "94_MSELoss",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.4795,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 112.4967,
+   "cand_p50_ms": 76.035
+  },
+  {
+   "task": "95_CrossEntropyLoss",
+   "correct": true,
+   "reason": "",
+   "speedup": 2.1218,
+   "max_abs_err": 9.5367431640625e-07,
+   "eager_p50_ms": 5.0117,
+   "cand_p50_ms": 2.362
+  },
+  {
+   "task": "96_HuberLoss",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.6435,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 75.6606,
+   "cand_p50_ms": 117.582
+  },
+  {
+   "task": "97_ScaledDotProductAttention",
+   "correct": true,
+   "reason": "",
+   "speedup": 1.0135,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 93.7963,
+   "cand_p50_ms": 92.5492
+  },
+  {
+   "task": "98_KLDivLoss",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9963,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 52.8702,
+   "cand_p50_ms": 53.0658
+  },
+  {
+   "task": "99_TripletMarginLoss",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9966,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 56.9004,
+   "cand_p50_ms": 57.0947
+  },
+  {
+   "task": "9_Tall_skinny_matrix_multiplication_",
+   "correct": true,
+   "reason": "",
+   "speedup": 0.9781,
+   "max_abs_err": 0.0,
+   "eager_p50_ms": 21.7372,
+   "cand_p50_ms": 22.2237
+  }
+ ]
+}

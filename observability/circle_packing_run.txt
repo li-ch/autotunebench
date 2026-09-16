@@ -1,0 +1,2240 @@
+2026-09-11 18:04:12,488 - INFO - Logging to checkpoints/circle_packing/logs/openevolve_20260911_180412.log
+2026-09-11 18:04:12,546 - INFO - Set random seed to 42 for reproducibility
+2026-09-11 18:04:12,609 - INFO - Initialized OpenAI LLM with model: qwen3.6-35b-a3b
+2026-09-11 18:04:12,609 - INFO - Initialized LLM ensemble with models: qwen3.6-35b-a3b (weight: 1.00)
+2026-09-11 18:04:12,613 - INFO - Initialized prompt sampler
+2026-09-11 18:04:12,614 - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-09-11 18:04:12,614 - INFO - Initialized program database with 0 programs
+2026-09-11 18:04:12,616 - INFO - Successfully loaded evaluation function from agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-11 18:04:12,616 - INFO - Initialized evaluator with agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-11 18:04:12,616 - INFO - Initialized OpenEvolve with agents/vendor/openevolve/examples/circle_packing/initial_program.py
+2026-09-11 18:04:12,616 - INFO - Adding initial program to database
+2026-09-11 18:04:12,747 - INFO - Evaluated program 20accc2c-4567-4396-b568-5d61da8de99b in 0.13s: validity=1.0000, sum_radii=0.9598, target_ratio=0.3642, combined_score=0.3642
+2026-09-11 18:04:12,747 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-09-11 18:04:12,753 - INFO - Initialized process parallel controller with 2 workers
+2026-09-11 18:04:12,754 - INFO - Set max None tasks per child
+2026-09-11 18:04:12,754 - INFO - Started process pool with 2 processes
+2026-09-11 18:04:12,754 - INFO - Using island-based evolution with 1 islands
+2026-09-11 18:04:12,754 - INFO - Island Status:
+2026-09-11 18:04:12,754 - INFO -  * Island 0: 1 programs, best=0.3642, avg=0.3642, diversity=0.00, gen=0 (best: 20accc2c-4567-4396-b568-5d61da8de99b)
+2026-09-11 18:04:12,754 - INFO - Starting process-based evolution from iteration 1 for 50 iterations (total: 51)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwdqspxlz.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 0.9597642169962064
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcsq8bmde.py.results
+
+2026-09-11 18:04:12,764 - INFO - Early stopping disabled
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+2026-09-11 18:21:18,960 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 5}
+2026-09-11 18:21:18,960 - INFO - New best program 39f8f161-6fde-4656-bbe8-0a708430e6da replaces 20accc2c-4567-4396-b568-5d61da8de99b (combined_score: 0.3642 → 0.4813, +0.1170)
+2026-09-11 18:21:18,960 - INFO - Iteration 2: Program 39f8f161-6fde-4656-bbe8-0a708430e6da (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 1025.28s
+2026-09-11 18:21:18,960 - INFO - Metrics: validity=1.0000, sum_radii=1.2681, target_ratio=0.4813, combined_score=0.4813
+2026-09-11 18:21:18,960 - INFO - 🌟 New best solution found at iteration 2: 39f8f161-6fde-4656-bbe8-0a708430e6da
+2026-09-11 18:22:29,110 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 9}
+2026-09-11 18:22:29,110 - INFO - Iteration 1: Program 88df6dd2-e184-490c-96df-a99964f65121 (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 1095.43s
+2026-09-11 18:22:29,110 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: array must be at least 2-d
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+2026-09-11 18:39:50,300 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 9} (fitness: 0.000 -> 0.653)
+2026-09-11 18:39:50,300 - INFO - New best program 293ae455-80e1-4571-97e3-f722d233d4ee replaces 39f8f161-6fde-4656-bbe8-0a708430e6da (combined_score: 0.4813 → 0.6533, +0.1720)
+2026-09-11 18:39:50,300 - INFO - Iteration 3: Program 293ae455-80e1-4571-97e3-f722d233d4ee (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 1111.33s
+2026-09-11 18:39:50,300 - INFO - Metrics: validity=1.0000, sum_radii=1.7214, target_ratio=0.6533, combined_score=0.6533, eval_time=0.0452
+2026-09-11 18:39:50,300 - INFO - 🌟 New best solution found at iteration 3: 293ae455-80e1-4571-97e3-f722d233d4ee
+2026-09-11 18:42:36,868 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 3, 'diversity': 5}
+2026-09-11 18:42:36,868 - INFO - New best program 41a380fb-f91b-4263-8ee7-ef271eed1c78 replaces 293ae455-80e1-4571-97e3-f722d233d4ee (combined_score: 0.6533 → 0.8125, +0.1592)
+2026-09-11 18:42:36,868 - INFO - Iteration 4: Program 41a380fb-f91b-4263-8ee7-ef271eed1c78 (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 1207.75s
+2026-09-11 18:42:36,868 - INFO - Metrics: validity=1.0000, sum_radii=2.1410, target_ratio=0.8125, combined_score=0.8125, eval_time=0.0467
+2026-09-11 18:42:36,868 - INFO - 🌟 New best solution found at iteration 4: 41a380fb-f91b-4263-8ee7-ef271eed1c78
+2026-09-11 18:47:28,039 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 3}
+2026-09-11 18:47:28,039 - INFO - Iteration 5: Program 37c17727-c4a7-48f9-820a-4083626a808f (parent: 39f8f161-6fde-4656-bbe8-0a708430e6da) completed in 457.74s
+2026-09-11 18:47:28,039 - INFO - Metrics: validity=1.0000, sum_radii=1.2908, target_ratio=0.4899, combined_score=0.4899
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+2026-09-11 18:58:11,180 - INFO - Iteration 7: Program dc84e3fc-65b9-47bb-8f75-9a27846986d7 (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 643.14s
+2026-09-11 18:58:11,180 - INFO - Metrics: validity=1.0000, sum_radii=1.0050, target_ratio=0.3814, combined_score=0.3814
+Error on attempt 3/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+All 4 attempts failed with error: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}
+LLM generation failed: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+2026-09-11 19:04:04,073 - WARNING - Iteration 6 error: LLM generation failed: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}
+2026-09-11 19:07:54,598 - INFO - Iteration 8: Program 46e2ce64-946f-43fc-8218-a2790c5d9ff2 (parent: 39f8f161-6fde-4656-bbe8-0a708430e6da) completed in 583.42s
+2026-09-11 19:07:54,598 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 1/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 2/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 3/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+Error on attempt 3/4: Error code: 400 - {'error': 'Engine protocol predict stream returned an error: {"code":500,"message":"Context size has been exceeded.","type":"server_error"}'}. Retrying...
+2026-09-11 19:22:40,052 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 3}
+2026-09-11 19:22:40,052 - INFO - Iteration 10: Program f6bcbee6-f631-482d-acb2-f79b715ed437 (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 885.45s
+2026-09-11 19:22:40,052 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 16 is out of bounds for axis 0 with size 16
+2026-09-11 19:22:40,052 - INFO - Checkpoint interval reached at iteration 10
+2026-09-11 19:22:40,053 - INFO - Island Status:
+2026-09-11 19:22:40,053 - INFO -  * Island 0: 8 programs, best=0.8125, avg=0.3978, diversity=789.70, gen=8 (best: 41a380fb-f91b-4263-8ee7-ef271eed1c78)
+2026-09-11 19:22:40,055 - INFO - Saved database with 8 programs to checkpoints/circle_packing/checkpoints/checkpoint_10
+2026-09-11 19:22:40,055 - INFO - Saved best program at checkpoint 10 with metrics: validity=1.0000, sum_radii=2.1410, target_ratio=0.8125, combined_score=0.8125, eval_time=0.0467
+2026-09-11 19:22:40,056 - INFO - Saved checkpoint at iteration 10 to checkpoints/circle_packing/checkpoints/checkpoint_10
+2026-09-11 19:26:07,301 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 2}
+2026-09-11 19:26:07,301 - INFO - Iteration 11: Program fa2da065-9281-4036-add6-3eef261d996a (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 207.25s
+2026-09-11 19:26:07,301 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:26:07,301 - WARNING - ⚠️  No 'combined_score' metric found in evaluation results. Using average of all numeric metrics (0.0000) for evolution guidance. For better evolution results, please modify your evaluator to return a 'combined_score' metric that properly weights different aspects of program performance.
+2026-09-11 19:26:23,729 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 2}
+2026-09-11 19:26:23,729 - INFO - Iteration 9: Program 7abb8413-5564-4753-91e8-6a4e164f8f0a (parent: 41a380fb-f91b-4263-8ee7-ef271eed1c78) completed in 1339.65s
+2026-09-11 19:26:23,729 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:28:58,724 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 2}
+2026-09-11 19:28:58,724 - INFO - Iteration 12: Program 49d63c21-8105-4d2b-ac1f-d1bb32d6eca5 (parent: dc84e3fc-65b9-47bb-8f75-9a27846986d7) completed in 171.42s
+2026-09-11 19:28:58,724 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 23 is out of bounds for axis 0 with size 23
+2026-09-11 19:29:25,746 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 1}
+2026-09-11 19:29:25,746 - INFO - Island 0 MAP-Elites coverage reached 10.0% (10/100 cells)
+2026-09-11 19:29:25,746 - INFO - Iteration 13: Program 82fb6200-56c1-4d80-b3b8-1a7c73dbfb04 (parent: 39f8f161-6fde-4656-bbe8-0a708430e6da) completed in 182.02s
+2026-09-11 19:29:25,746 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 19:32:42,640 - INFO - Iteration 14: Program d744f7e8-05ba-4c50-ac5b-9c462e883c29 (parent: dc84e3fc-65b9-47bb-8f75-9a27846986d7) completed in 223.92s
+2026-09-11 19:32:42,640 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+Stage 1 evaluation timed out after 60s
+2026-09-11 19:35:34,989 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 1}
+2026-09-11 19:35:34,989 - INFO - Iteration 16: Program 868b4342-ac8b-454b-b634-edfc488e57b3 (parent: 46e2ce64-946f-43fc-8218-a2790c5d9ff2) completed in 172.35s
+2026-09-11 19:35:34,989 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+/Users/li/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/asyncio/events.py:88: RuntimeWarning: The executor did not finishing joining its threads within 300 seconds.
+  self._context.run(self._callback, *self._args)
+2026-09-11 19:39:36,557 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 0}
+2026-09-11 19:39:36,558 - INFO - Iteration 15: Program b60d446b-338d-4665-a58d-6dd8149016ce (parent: 7abb8413-5564-4753-91e8-6a4e164f8f0a) completed in 610.81s
+2026-09-11 19:39:36,558 - INFO - Metrics: stage1_passed=0.0000, error=0.0000, timeout=1.0000
+2026-09-11 19:40:17,578 - INFO - Iteration 17: Program e27f8050-4b95-41d4-bf04-0a698298eb75 (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 282.59s
+2026-09-11 19:40:17,578 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:43:03,544 - INFO - Iteration 18: Program d4ef6e6f-4c58-49cd-b26d-961f15adb418 (parent: dc84e3fc-65b9-47bb-8f75-9a27846986d7) completed in 206.99s
+2026-09-11 19:43:03,544 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 23 is out of bounds for axis 0 with size 23
+2026-09-11 19:44:18,921 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 0}
+2026-09-11 19:44:18,921 - INFO - Iteration 19: Program 5dedbc5e-27e2-467f-94b7-bc7d874df0e6 (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 241.34s
+2026-09-11 19:44:18,921 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 19:46:13,658 - INFO - Iteration 20: Program c70a8879-a63d-4a52-828f-cdee6eb3f1f8 (parent: fa2da065-9281-4036-add6-3eef261d996a) completed in 190.10s
+2026-09-11 19:46:13,658 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:46:13,658 - INFO - Checkpoint interval reached at iteration 20
+2026-09-11 19:46:13,659 - INFO - Island Status:
+2026-09-11 19:46:13,659 - INFO -  * Island 0: 19 programs, best=0.8125, avg=0.1675, diversity=789.70, gen=19 (best: 41a380fb-f91b-4263-8ee7-ef271eed1c78)
+2026-09-11 19:46:13,666 - INFO - Saved database with 19 programs to checkpoints/circle_packing/checkpoints/checkpoint_20
+2026-09-11 19:46:13,666 - INFO - Saved best program at checkpoint 20 with metrics: validity=1.0000, sum_radii=2.1410, target_ratio=0.8125, combined_score=0.8125, eval_time=0.0467
+2026-09-11 19:46:13,666 - INFO - Saved checkpoint at iteration 20 to checkpoints/circle_packing/checkpoints/checkpoint_20
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_4468kvr.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.2681071850976267
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpdh0r7w5l.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxjj5jowj.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7214491875623543
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5pg029jl.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxjj5jowj.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7214491875623543
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5xz9izfi.py.results
+
+Evaluation: valid=True, sum_radii=1.721449, target=2.635, ratio=0.653301, time=0.05s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpbbbgb73i.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.290768481160811
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfs7h9_t4.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl_u1vxxe.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.005020188782953
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkzvac0bf.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqmhrnxp9.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.8299999999999996
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz69d8qyd.py.results
+
+Circle 5 at (1.155, 0.14) with radius 0.005 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwby7vdmt.py
+Calling run_packing()...
+Error in subprocess: index 16 is out of bounds for axis 0 with size 16
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmplys70vsw.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmplys70vsw.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwby7vdmt.py", line 36, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwby7vdmt.py", line 25, in construct_packing
+    d = np.hypot(ci[0]-c[j][0], ci[1]-c[j][1])
+                       ~^^^
+IndexError: index 16 is out of bounds for axis 0 with size 16
+
+Stage 1 evaluation failed: Program execution failed: index 16 is out of bounds for axis 0 with size 16
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 16 is out of bounds for axis 0 with size 16
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpb6n0_lg8.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.0299999999999994
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcmsh37wk.py.results
+
+Invalid shapes: centers=(20, 2), radii=(20,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphx3h_vob.py
+Calling run_packing()...
+Error in subprocess: index 23 is out of bounds for axis 0 with size 23
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpivr2v6kx.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpivr2v6kx.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphx3h_vob.py", line 30, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphx3h_vob.py", line 23, in construct_packing
+    d = np.hypot(p[0]-centers[j][0], p[1]-centers[j][1])
+                      ~~~~~~~^^^
+IndexError: index 23 is out of bounds for axis 0 with size 23
+
+Stage 1 evaluation failed: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkmu0vjss.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.05
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5mqvqpsn.py.results
+
+Invalid shapes: centers=(20, 2), radii=(20,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz5xw_64w.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9799999999999995
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpg_q2serh.py.results
+
+Invalid shapes: centers=(20, 2), radii=(20,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmps7pnwzs5.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.299999195718609
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcjnew943.py.results
+
+Invalid shapes: centers=(25, 2), radii=(25,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnjqvt2cm.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.3099999999999996
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpeol4m841.py.results
+
+Circle 5 at (1.1150000000000002, 0.16) with radius 0.05 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcur97rkh.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7128630591107088
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7p557o1r.py.results
+2026-09-11 19:47:22,106 - INFO - Iteration 21: Program 49839736-a42d-4875-9191-dbbfdc5ae13a (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 183.19s
+2026-09-11 19:47:22,106 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 19:48:15,768 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.000 -> 0.758)
+2026-09-11 19:48:15,768 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:48:15,769 - INFO - Population size after cleanup: 20
+2026-09-11 19:48:15,769 - INFO - Iteration 22: Program 4f65c809-bdd3-4a05-aea2-180aeb2786cb (parent: 82fb6200-56c1-4d80-b3b8-1a7c73dbfb04) completed in 122.11s
+2026-09-11 19:48:15,769 - INFO - Metrics: validity=1.0000, sum_radii=1.9976, target_ratio=0.7581, combined_score=0.7581, eval_time=0.0873
+2026-09-11 19:49:40,015 - INFO - Iteration 23: Program 75d6ded2-e921-4546-84fc-906b99d17717 (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 137.90s
+2026-09-11 19:49:40,015 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 20 is out of bounds for axis 0 with size 20
+2026-09-11 19:51:37,083 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 3, 'diversity': 1}
+2026-09-11 19:51:37,083 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:51:37,083 - INFO - Population size after cleanup: 20
+2026-09-11 19:51:37,084 - INFO - Iteration 24: Program 630f41d5-641c-41ca-8208-830dc7958c2a (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 201.31s
+2026-09-11 19:51:37,084 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:52:56,776 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 0}
+2026-09-11 19:52:56,776 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:52:56,776 - INFO - Population size after cleanup: 20
+2026-09-11 19:52:56,776 - INFO - Iteration 25: Program 28316812-d936-42fe-bb75-f20e63af4bf3 (parent: 7abb8413-5564-4753-91e8-6a4e164f8f0a) completed in 196.76s
+2026-09-11 19:52:56,776 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:55:02,492 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:55:02,492 - INFO - Population size after cleanup: 20
+2026-09-11 19:55:02,492 - INFO - Iteration 26: Program 0eb737a7-585f-401d-a904-0b7404096268 (parent: 4f65c809-bdd3-4a05-aea2-180aeb2786cb) completed in 205.42s
+2026-09-11 19:55:02,492 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 19:56:42,127 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:56:42,127 - INFO - Population size after cleanup: 20
+2026-09-11 19:56:42,127 - INFO - Iteration 27: Program b38bf554-69ea-4185-ba71-b75beebb7c3e (parent: 39f8f161-6fde-4656-bbe8-0a708430e6da) completed in 225.36s
+2026-09-11 19:56:42,127 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 19:59:28,058 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:59:28,058 - INFO - Population size after cleanup: 20
+2026-09-11 19:59:28,058 - INFO - Iteration 28: Program beb2c53a-f7c6-4119-b3ce-0fb20ee426f2 (parent: f6bcbee6-f631-482d-acb2-f79b715ed437) completed in 265.56s
+2026-09-11 19:59:28,058 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 19:59:53,847 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.000 -> 0.803)
+2026-09-11 19:59:53,847 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 19:59:53,847 - INFO - Population size after cleanup: 20
+2026-09-11 19:59:53,847 - INFO - Iteration 29: Program 110ae8dd-6631-4178-b1ba-ee10dea9d993 (parent: 630f41d5-641c-41ca-8208-830dc7958c2a) completed in 191.72s
+2026-09-11 19:59:53,847 - INFO - Metrics: validity=1.0000, sum_radii=2.1149, target_ratio=0.8026, combined_score=0.8026, eval_time=0.0863
+2026-09-11 20:03:06,023 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:03:06,023 - INFO - Population size after cleanup: 20
+2026-09-11 20:03:06,023 - INFO - Iteration 31: Program f09ac2b5-9881-4f61-a355-a6dd6b2a2d94 (parent: 75d6ded2-e921-4546-84fc-906b99d17717) completed in 192.17s
+2026-09-11 20:03:06,023 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm8fdw5f3.py
+Calling run_packing()...
+Error in subprocess: array must be at least 2-d
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6cw7hcqe.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6cw7hcqe.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm8fdw5f3.py", line 62, in run_packing
+    centers, radii, sum_radii = construct_packing()
+                                ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm8fdw5f3.py", line 30, in construct_packing
+    radii = compute_max_radii(centers)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm8fdw5f3.py", line 45, in compute_max_radii
+    np.fill_diagonal(dists, np.inf)
+  File "/Users/li/.cache/uv/archive-v0/DA5WgDoV6XDybv0J/lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.py", line 906, in fill_diagonal
+    raise ValueError("array must be at least 2-d")
+ValueError: array must be at least 2-d
+
+Stage 1 evaluation failed: Program execution failed: array must be at least 2-d
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: array must be at least 2-d
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcs0cgn5s.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1409565954830376
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1w4j834h.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcs0cgn5s.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1409565954830376
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmplw1qvnte.py.results
+
+Evaluation: valid=True, sum_radii=2.140957, target=2.635, ratio=0.812507, time=0.05s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpktm78789.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2302775637731993
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp964_8vl5.py.results
+
+Invalid shapes: centers=(24, 2), radii=(24,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcntj9r3g.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.5213733511740837
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpb9bm4jwt.py.results
+
+Circle 20 has negative radius -0.027676038879049347
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpujw8x2mn.py
+Calling run_packing()...
+Error in subprocess: index 23 is out of bounds for axis 0 with size 23
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcqwmljkt.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcqwmljkt.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpujw8x2mn.py", line 32, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpujw8x2mn.py", line 23, in construct_packing
+    ci = c[i]
+         ~^^^
+IndexError: index 23 is out of bounds for axis 0 with size 23
+
+Stage 1 evaluation failed: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+
+Stage 1 evaluation timed out: Process timed out after 600 seconds
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfy0evxvl.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.225
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8a7ixjcw.py.results
+
+Invalid shapes: centers=(25, 2), radii=(25,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8j3k666n.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9976338686382775
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgk_udwef.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8j3k666n.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9976338686382775
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz98idcfx.py.results
+
+Evaluation: valid=True, sum_radii=1.997634, target=2.635, ratio=0.758115, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp4gg67ri6.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2649999999999992
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpu7j24bff.py.results
+
+Invalid shapes: centers=(25, 2), radii=(25,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9q1i7eob.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.718724084807211
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvxuedmon.py.results
+
+Circle 24 at (0.13, 1.166) with radius 1e-07 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnh26xnl_.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.143038024709303
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpu7qrtcea.py.results
+
+Circle 5 at (1.0150000000000001, 0.12) with radius 1e-08 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxllqeyhb.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.3935591987294953
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0_4irjnz.py.results
+2026-09-11 20:03:58,132 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.758 -> 0.908)
+2026-09-11 20:03:58,132 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:03:58,132 - INFO - Population size after cleanup: 20
+2026-09-11 20:03:58,132 - INFO - New best program e3386b57-17e9-43e4-8e8e-781f5182d644 replaces 41a380fb-f91b-4263-8ee7-ef271eed1c78 (combined_score: 0.8125 → 0.9084, +0.0959)
+2026-09-11 20:03:58,132 - INFO - Iteration 30: Program e3386b57-17e9-43e4-8e8e-781f5182d644 (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 270.08s
+2026-09-11 20:03:58,132 - INFO - Metrics: validity=1.0000, sum_radii=2.3936, target_ratio=0.9084, combined_score=0.9084, eval_time=0.0835
+2026-09-11 20:03:58,133 - INFO - 🌟 New best solution found at iteration 30: e3386b57-17e9-43e4-8e8e-781f5182d644
+2026-09-11 20:03:58,133 - INFO - Checkpoint interval reached at iteration 30
+2026-09-11 20:03:58,133 - INFO - Island Status:
+2026-09-11 20:03:58,133 - INFO -  * Island 0: 19 programs, best=0.9084, avg=0.2576, diversity=795.85, gen=30 (best: e3386b57-17e9-43e4-8e8e-781f5182d644)
+2026-09-11 20:03:58,140 - INFO - Saved database with 19 programs to checkpoints/circle_packing/checkpoints/checkpoint_30
+2026-09-11 20:03:58,140 - INFO - Saved best program at checkpoint 30 with metrics: validity=1.0000, sum_radii=2.3936, target_ratio=0.9084, combined_score=0.9084, eval_time=0.0835
+2026-09-11 20:03:58,140 - INFO - Saved checkpoint at iteration 30 to checkpoints/circle_packing/checkpoints/checkpoint_30
+2026-09-11 20:06:46,868 - INFO - Iteration 32: Program 2f824aad-b80b-4038-86af-02b05acaa18d (parent: 5dedbc5e-27e2-467f-94b7-bc7d874df0e6) completed in 220.85s
+2026-09-11 20:06:46,869 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 20:07:16,939 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:07:16,939 - INFO - Population size after cleanup: 20
+2026-09-11 20:07:16,940 - INFO - Iteration 33: Program f868d5c7-7e6f-4137-a2bf-62e4bbd1c27f (parent: 4f65c809-bdd3-4a05-aea2-180aeb2786cb) completed in 198.80s
+2026-09-11 20:07:16,940 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 20 is out of bounds for axis 0 with size 20
+2026-09-11 20:09:21,769 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:09:21,770 - INFO - Population size after cleanup: 20
+2026-09-11 20:09:21,770 - INFO - Iteration 35: Program 6d67c175-4a4a-4f19-86de-0ef644ef7ff7 (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 124.83s
+2026-09-11 20:09:21,770 - INFO - Metrics: validity=1.0000, sum_radii=2.3572, target_ratio=0.8946, combined_score=0.8946, eval_time=0.0840
+2026-09-11 20:09:37,462 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.000 -> 0.664)
+2026-09-11 20:09:37,462 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:09:37,462 - INFO - Population size after cleanup: 20
+2026-09-11 20:09:37,462 - INFO - Iteration 34: Program 1abf01a4-e609-4907-8581-3fe1e73d5165 (parent: 20accc2c-4567-4396-b568-5d61da8de99b) completed in 170.58s
+2026-09-11 20:09:37,462 - INFO - Metrics: validity=1.0000, sum_radii=1.7509, target_ratio=0.6645, combined_score=0.6645, eval_time=0.0772
+2026-09-11 20:12:39,703 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:12:39,703 - INFO - Population size after cleanup: 20
+2026-09-11 20:12:39,703 - INFO - Iteration 36: Program bf24e185-9009-4477-b747-b697c5d6d21b (parent: 2f824aad-b80b-4038-86af-02b05acaa18d) completed in 197.92s
+2026-09-11 20:12:39,703 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 20:15:00,933 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.803 -> 0.829)
+2026-09-11 20:15:00,933 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:15:00,933 - INFO - Population size after cleanup: 20
+2026-09-11 20:15:00,934 - INFO - Iteration 37: Program 65281bdc-53c1-4b14-a57a-ffa4d765e186 (parent: 2f824aad-b80b-4038-86af-02b05acaa18d) completed in 323.48s
+2026-09-11 20:15:00,934 - INFO - Metrics: validity=1.0000, sum_radii=2.1837, target_ratio=0.8287, combined_score=0.8287, eval_time=0.0818
+2026-09-11 20:15:59,006 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.829 -> 0.906)
+2026-09-11 20:15:59,006 - INFO - Iteration 38: Program 5bf79d52-c601-4470-b5bf-357a41b139e8 (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 199.30s
+2026-09-11 20:15:59,006 - INFO - Metrics: validity=1.0000, sum_radii=2.3869, target_ratio=0.9058, combined_score=0.9058, eval_time=0.0829
+2026-09-11 20:17:49,627 - INFO - Iteration 40: Program 5d9ea278-b236-4ff0-bba8-2852679f7c60 (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 110.62s
+2026-09-11 20:17:49,627 - INFO - Metrics: validity=1.0000, sum_radii=2.3571, target_ratio=0.8946, combined_score=0.8946, eval_time=0.0826
+2026-09-11 20:17:49,627 - INFO - Checkpoint interval reached at iteration 40
+2026-09-11 20:17:49,627 - INFO - Island Status:
+2026-09-11 20:17:49,627 - INFO -  * Island 0: 20 programs, best=0.9084, avg=0.3725, diversity=863.68, gen=38 (best: e3386b57-17e9-43e4-8e8e-781f5182d644)
+2026-09-11 20:17:49,633 - INFO - Saved database with 20 programs to checkpoints/circle_packing/checkpoints/checkpoint_40
+2026-09-11 20:17:49,634 - INFO - Saved best program at checkpoint 40 with metrics: validity=1.0000, sum_radii=2.3936, target_ratio=0.9084, combined_score=0.9084, eval_time=0.0835
+2026-09-11 20:17:49,634 - INFO - Saved checkpoint at iteration 40 to checkpoints/circle_packing/checkpoints/checkpoint_40
+2026-09-11 20:19:01,183 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:19:01,184 - INFO - Population size after cleanup: 20
+2026-09-11 20:19:01,184 - INFO - Iteration 39: Program 9f101f24-0d27-48c9-a947-759994b03d72 (parent: fa2da065-9281-4036-add6-3eef261d996a) completed in 240.25s
+2026-09-11 20:19:01,184 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+2026-09-11 20:21:28,405 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:21:28,405 - INFO - Population size after cleanup: 20
+2026-09-11 20:21:28,405 - INFO - Iteration 42: Program 338f255c-6bcb-4733-aa66-7bc51ec8c160 (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 147.21s
+2026-09-11 20:21:28,405 - INFO - Metrics: validity=1.0000, sum_radii=2.3562, target_ratio=0.8942, combined_score=0.8942, eval_time=0.0824
+2026-09-11 20:23:24,053 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:23:24,053 - INFO - Population size after cleanup: 20
+2026-09-11 20:23:24,053 - INFO - Iteration 41: Program dde870a2-96d6-4ce8-ad53-d6932a48f04d (parent: 65281bdc-53c1-4b14-a57a-ffa4d765e186) completed in 334.43s
+2026-09-11 20:23:24,054 - INFO - Metrics: validity=1.0000, sum_radii=2.2159, target_ratio=0.8409, combined_score=0.8409, eval_time=0.0841
+2026-09-11 20:24:02,506 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:24:02,507 - INFO - Population size after cleanup: 20
+2026-09-11 20:24:02,507 - INFO - Iteration 43: Program bb5fd71f-6ce3-4193-953c-b6a8bfc98add (parent: 41a380fb-f91b-4263-8ee7-ef271eed1c78) completed in 154.10s
+2026-09-11 20:24:02,507 - INFO - Metrics: validity=1.0000, sum_radii=2.1732, target_ratio=0.8247, combined_score=0.8247, eval_time=0.0828
+2026-09-11 20:26:11,070 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:26:11,070 - INFO - Population size after cleanup: 20
+2026-09-11 20:26:11,070 - INFO - Iteration 44: Program 143602a1-bff9-4807-a0f4-d657723fc98f (parent: 41a380fb-f91b-4263-8ee7-ef271eed1c78) completed in 167.01s
+2026-09-11 20:26:11,070 - INFO - Metrics: validity=0.0000, error=Invalid shapes
+
+Circle 24 at (0.13, 1.1588381751999999) with radius 1e-07 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_j5lvfli.py
+Calling run_packing()...
+Error in subprocess: index 20 is out of bounds for axis 0 with size 20
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpw7618vwt.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpw7618vwt.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_j5lvfli.py", line 27, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_j5lvfli.py", line 20, in construct_packing
+    dist = np.hypot(c[i][0]-c[j][0], c[i][1]-c[j][1])
+                            ~^^^
+IndexError: index 20 is out of bounds for axis 0 with size 20
+
+Stage 1 evaluation failed: Program execution failed: index 20 is out of bounds for axis 0 with size 20
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 20 is out of bounds for axis 0 with size 20
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptne4d83m.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2139564395208287
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp4virzguz.py.results
+
+Invalid shapes: centers=(23, 2), radii=(23,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptm72bt0b.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1299999999999994
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp74w4wdyy.py.results
+
+Invalid shapes: centers=(23, 2), radii=(23,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvp1wm4fc.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1148967045486056
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpg7ounl75.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvp1wm4fc.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1148967045486056
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsu248lbt.py.results
+
+Evaluation: valid=True, sum_radii=2.114897, target=2.635, ratio=0.802617, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1vhetm18.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.781923093309719
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpf4f21gja.py.results
+
+Circle 20 at (0.2505, 1.0356760388790494) with radius 1e-07 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprtkw1k9t.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1562336685545014
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpdenas7fv.py.results
+
+Circle 5 at (1.155, 0.14) with radius 1e-07 is outside the unit square
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxh8i7v3a.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7509164121783998
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzjn2ss9s.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxh8i7v3a.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7509164121783998
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9xkjniet.py.results
+
+Evaluation: valid=True, sum_radii=1.750916, target=2.635, ratio=0.664484, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgh6q2xqw.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.183737705302989
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp55sqq66e.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgh6q2xqw.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.183737705302989
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphjuu1xd2.py.results
+
+Evaluation: valid=True, sum_radii=2.183738, target=2.635, ratio=0.828743, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptrbfs27c.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.145
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqt21oobh.py.results
+
+Invalid shapes: centers=(22, 2), radii=(22,)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6r7lgnht.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.356238408760234
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmn34z3aw.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6r7lgnht.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.356238408760234
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptxyaoufr.py.results
+
+Evaluation: valid=True, sum_radii=2.356238, target=2.635, ratio=0.894208, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpbrhunc7o.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1731608743258612
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmkn56n88.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpbrhunc7o.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1731608743258612
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp98b02zls.py.results
+
+Evaluation: valid=True, sum_radii=2.173161, target=2.635, ratio=0.824729, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpd8tkuv80.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.3869045507602173
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz8q1x41m.py.results
+2026-09-11 20:26:26,019 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:26:26,019 - INFO - Population size after cleanup: 20
+2026-09-11 20:26:26,019 - INFO - Iteration 45: Program b21246af-69ee-41a2-9ba3-fe3033e20156 (parent: 37c17727-c4a7-48f9-820a-4083626a808f) completed in 143.52s
+2026-09-11 20:26:26,019 - INFO - Metrics: validity=1.0000, sum_radii=2.3869, target_ratio=0.9058, combined_score=0.9058, eval_time=0.0739
+2026-09-11 20:29:00,584 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.906 -> 0.910)
+2026-09-11 20:29:00,584 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:29:00,584 - INFO - Population size after cleanup: 20
+2026-09-11 20:29:00,584 - INFO - New best program c7f89b36-9a0a-4eac-a0b5-48560aa487e3 replaces e3386b57-17e9-43e4-8e8e-781f5182d644 (combined_score: 0.9084 → 0.9103, +0.0020)
+2026-09-11 20:29:00,584 - INFO - Iteration 47: Program c7f89b36-9a0a-4eac-a0b5-48560aa487e3 (parent: 1abf01a4-e609-4907-8581-3fe1e73d5165) completed in 154.57s
+2026-09-11 20:29:00,584 - INFO - Metrics: validity=1.0000, sum_radii=2.3988, target_ratio=0.9103, combined_score=0.9103, eval_time=0.0853
+2026-09-11 20:29:00,584 - INFO - 🌟 New best solution found at iteration 47: c7f89b36-9a0a-4eac-a0b5-48560aa487e3
+2026-09-11 20:31:33,002 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.664 -> 0.888)
+2026-09-11 20:31:33,003 - INFO - Iteration 48: Program b736c793-b682-4a83-9994-40dd41876e74 (parent: 293ae455-80e1-4571-97e3-f722d233d4ee) completed in 152.42s
+2026-09-11 20:31:33,003 - INFO - Metrics: validity=1.0000, sum_radii=2.3403, target_ratio=0.8882, combined_score=0.8882, eval_time=0.0860
+2026-09-11 20:32:17,844 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.000 -> 0.884)
+2026-09-11 20:32:17,844 - INFO - Iteration 46: Program 71c6d294-8290-4327-a6e2-fc08202af60c (parent: e3386b57-17e9-43e4-8e8e-781f5182d644) completed in 366.78s
+2026-09-11 20:32:17,844 - INFO - Metrics: validity=1.0000, sum_radii=2.3288, target_ratio=0.8838, combined_score=0.8838, eval_time=0.0836
+2026-09-11 20:34:06,797 - INFO - Iteration 49: Program 7f8a1c00-2538-40c3-b983-9a2bcc849ae5 (parent: fa2da065-9281-4036-add6-3eef261d996a) completed in 153.80s
+2026-09-11 20:34:06,797 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 20:35:37,444 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 20:35:37,444 - INFO - Population size after cleanup: 20
+2026-09-11 20:35:37,444 - INFO - Iteration 50: Program 2aa33ac3-5e8f-4b58-ace4-1d1b030adda3 (parent: 41a380fb-f91b-4263-8ee7-ef271eed1c78) completed in 199.60s
+2026-09-11 20:35:37,444 - INFO - Metrics: validity=1.0000, sum_radii=2.3907, target_ratio=0.9073, combined_score=0.9073, eval_time=0.0829
+2026-09-11 20:35:37,444 - INFO - Checkpoint interval reached at iteration 50
+2026-09-11 20:35:37,445 - INFO - Island Status:
+2026-09-11 20:35:37,445 - INFO -  * Island 0: 20 programs, best=0.9103, avg=0.5444, diversity=754.50, gen=49 (best: c7f89b36-9a0a-4eac-a0b5-48560aa487e3)
+2026-09-11 20:35:37,450 - INFO - Saved database with 20 programs to checkpoints/circle_packing/checkpoints/checkpoint_50
+2026-09-11 20:35:37,450 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3988, target_ratio=0.9103, combined_score=0.9103, eval_time=0.0853
+2026-09-11 20:35:37,450 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing/checkpoints/checkpoint_50
+2026-09-11 20:35:37,450 - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-09-11 20:35:37,455 - INFO - Saved database with 20 programs to checkpoints/circle_packing/checkpoints/checkpoint_50
+2026-09-11 20:35:37,455 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3988, target_ratio=0.9103, combined_score=0.9103, eval_time=0.0853
+2026-09-11 20:35:37,455 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing/checkpoints/checkpoint_50
+2026-09-11 20:35:37,463 - INFO - Stopped process pool
+2026-09-11 20:35:37,463 - INFO - Using tracked best program: c7f89b36-9a0a-4eac-a0b5-48560aa487e3
+2026-09-11 20:35:37,463 - INFO - Evolution complete. Best program has metrics: validity=1.0000, sum_radii=2.3988, target_ratio=0.9103, combined_score=0.9103, eval_time=0.0853
+2026-09-11 20:35:37,464 - INFO - Saved best program to checkpoints/circle_packing/best/best_program.py with program info to checkpoints/circle_packing/best/best_program_info.json
+
+Evolution complete!
+Best program metrics:
+  validity: 1.0000
+  sum_radii: 2.3988
+  target_ratio: 0.9103
+  combined_score: 0.9103
+  eval_time: 0.0853
+
+Latest checkpoint saved at: checkpoints/circle_packing/checkpoints/checkpoint_50
+To resume, use: --checkpoint checkpoints/circle_packing/checkpoints/checkpoint_50
+2026-09-11 21:32:11,924 - INFO - Logging to checkpoints/circle_packing_run2/logs/openevolve_20260911_213211.log
+2026-09-11 21:32:11,939 - INFO - Set random seed to 42 for reproducibility
+2026-09-11 21:32:11,953 - INFO - Initialized OpenAI LLM with model: qwen3.6-35b-a3b
+2026-09-11 21:32:11,953 - INFO - Initialized LLM ensemble with models: qwen3.6-35b-a3b (weight: 1.00)
+2026-09-11 21:32:11,954 - INFO - Initialized prompt sampler
+2026-09-11 21:32:11,954 - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-09-11 21:32:11,954 - INFO - Initialized program database with 0 programs
+2026-09-11 21:32:11,955 - INFO - Successfully loaded evaluation function from agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-11 21:32:11,955 - INFO - Initialized evaluator with agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-11 21:32:11,955 - INFO - Initialized OpenEvolve with agents/vendor/openevolve/examples/circle_packing/initial_program.py
+2026-09-11 21:32:11,955 - INFO - Adding initial program to database
+2026-09-11 21:32:11,995 - INFO - Evaluated program 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc in 0.04s: validity=1.0000, sum_radii=0.9598, target_ratio=0.3642, combined_score=0.3642
+2026-09-11 21:32:11,995 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-09-11 21:32:11,996 - INFO - Initialized process parallel controller with 2 workers
+2026-09-11 21:32:11,997 - INFO - Set max None tasks per child
+2026-09-11 21:32:11,997 - INFO - Started process pool with 2 processes
+2026-09-11 21:32:11,997 - INFO - Using island-based evolution with 1 islands
+2026-09-11 21:32:11,997 - INFO - Island Status:
+2026-09-11 21:32:11,997 - INFO -  * Island 0: 1 programs, best=0.3642, avg=0.3642, diversity=0.00, gen=0 (best: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc)
+2026-09-11 21:32:11,997 - INFO - Starting process-based evolution from iteration 1 for 50 iterations (total: 51)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp062wdi6a.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 0.9597642169962064
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp72k6jv4x.py.results
+
+2026-09-11 21:32:12,000 - INFO - Early stopping disabled
+2026-09-11 21:35:03,701 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 5}
+2026-09-11 21:35:03,701 - INFO - New best program 106edd6d-a441-4d76-a6ec-fbfba417b601 replaces 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc (combined_score: 0.3642 → 0.5006, +0.1364)
+2026-09-11 21:35:03,701 - INFO - Iteration 2: Program 106edd6d-a441-4d76-a6ec-fbfba417b601 (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 171.41s
+2026-09-11 21:35:03,702 - INFO - Metrics: validity=1.0000, sum_radii=1.3191, target_ratio=0.5006, combined_score=0.5006, eval_time=0.0679
+2026-09-11 21:35:03,702 - INFO - 🌟 New best solution found at iteration 2: 106edd6d-a441-4d76-a6ec-fbfba417b601
+2026-09-11 21:35:56,360 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 0}
+2026-09-11 21:35:56,360 - INFO - Iteration 1: Program 236012ec-61db-4e76-a19a-54206ac31e26 (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 224.07s
+2026-09-11 21:35:56,360 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: invalid index to scalar variable.
+2026-09-11 21:38:56,602 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 5, 'diversity': 0} (fitness: 0.364 -> 0.645)
+2026-09-11 21:38:56,602 - INFO - New best program e66d8898-2f9f-4984-8e4c-268533f60eac replaces 106edd6d-a441-4d76-a6ec-fbfba417b601 (combined_score: 0.5006 → 0.6451, +0.1445)
+2026-09-11 21:38:56,602 - INFO - Iteration 3: Program e66d8898-2f9f-4984-8e4c-268533f60eac (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 232.89s
+2026-09-11 21:38:56,602 - INFO - Metrics: validity=1.0000, sum_radii=1.7000, target_ratio=0.6451, combined_score=0.6451, eval_time=0.0830
+2026-09-11 21:38:56,602 - INFO - 🌟 New best solution found at iteration 3: e66d8898-2f9f-4984-8e4c-268533f60eac
+2026-09-11 21:39:27,321 - INFO - Iteration 4: Program ee4849aa-7562-4af7-8c71-49e4f2327a7c (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 210.96s
+2026-09-11 21:39:27,321 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 23 is out of bounds for axis 0 with size 23
+2026-09-11 21:42:20,589 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 2}
+2026-09-11 21:42:20,589 - INFO - Iteration 5: Program 1af3d762-b4c9-4b5f-b2bd-1e74ab80553f (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 203.99s
+2026-09-11 21:42:20,589 - INFO - Metrics: validity=1.0000, sum_radii=1.2130, target_ratio=0.4604, combined_score=0.4604
+2026-09-11 21:43:11,133 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 0}
+2026-09-11 21:43:11,133 - INFO - Iteration 6: Program 9cc950e8-07c3-4bd0-a171-a2745f98e35c (parent: 3ac1f7f0-f0c9-45ce-bcf6-4417f9e0b0cc) completed in 223.81s
+2026-09-11 21:43:11,133 - INFO - Metrics: validity=1.0000, sum_radii=1.2607, target_ratio=0.4785, combined_score=0.4785
+2026-09-11 21:46:20,701 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 3, 'diversity': 0}
+2026-09-11 21:46:20,701 - INFO - New best program fddd64a1-f05d-4a23-a18d-6d867f9b07af replaces e66d8898-2f9f-4984-8e4c-268533f60eac (combined_score: 0.6451 → 0.8192, +0.1741)
+2026-09-11 21:46:20,701 - INFO - Iteration 7: Program fddd64a1-f05d-4a23-a18d-6d867f9b07af (parent: 106edd6d-a441-4d76-a6ec-fbfba417b601) completed in 240.11s
+2026-09-11 21:46:20,701 - INFO - Metrics: validity=1.0000, sum_radii=2.1587, target_ratio=0.8192, combined_score=0.8192, eval_time=0.0738
+2026-09-11 21:46:20,701 - INFO - 🌟 New best solution found at iteration 7: fddd64a1-f05d-4a23-a18d-6d867f9b07af
+2026-09-11 21:48:32,519 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 0}
+2026-09-11 21:48:32,519 - INFO - Iteration 8: Program 59309679-67b0-4235-91a9-4af5f7916779 (parent: e66d8898-2f9f-4984-8e4c-268533f60eac) completed in 321.39s
+2026-09-11 21:48:32,519 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 21:49:55,431 - INFO - Iteration 9: Program 1c12d165-d0bf-407b-b22b-32f4e7b6c6ad (parent: 106edd6d-a441-4d76-a6ec-fbfba417b601) completed in 214.73s
+2026-09-11 21:49:55,431 - INFO - Metrics: validity=1.0000, sum_radii=1.1549, target_ratio=0.4383, combined_score=0.4383
+2026-09-11 21:52:41,800 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.000 -> 0.798)
+2026-09-11 21:52:41,800 - INFO - Iteration 10: Program 25a2a3c5-bec2-4954-9f30-1b19314a75b7 (parent: 106edd6d-a441-4d76-a6ec-fbfba417b601) completed in 249.28s
+2026-09-11 21:52:41,800 - INFO - Metrics: validity=1.0000, sum_radii=2.1030, target_ratio=0.7981, combined_score=0.7981, eval_time=0.0861
+2026-09-11 21:52:41,800 - INFO - Checkpoint interval reached at iteration 10
+2026-09-11 21:52:41,800 - INFO - Island Status:
+2026-09-11 21:52:41,800 - INFO -  * Island 0: 9 programs, best=0.8192, avg=0.4600, diversity=219.68, gen=10 (best: fddd64a1-f05d-4a23-a18d-6d867f9b07af)
+2026-09-11 21:52:41,804 - INFO - Saved database with 9 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_10
+2026-09-11 21:52:41,804 - INFO - Saved best program at checkpoint 10 with metrics: validity=1.0000, sum_radii=2.1587, target_ratio=0.8192, combined_score=0.8192, eval_time=0.0738
+2026-09-11 21:52:41,804 - INFO - Saved checkpoint at iteration 10 to checkpoints/circle_packing_run2/checkpoints/checkpoint_10
+2026-09-11 21:53:34,595 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 3}
+2026-09-11 21:53:34,595 - INFO - Iteration 11: Program df328176-5f97-4873-92e7-60118276c855 (parent: 1af3d762-b4c9-4b5f-b2bd-1e74ab80553f) completed in 219.17s
+2026-09-11 21:53:34,595 - INFO - Metrics: validity=1.0000, sum_radii=2.1059, target_ratio=0.7992, combined_score=0.7992, eval_time=0.0835
+2026-09-11 21:56:28,011 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 2}
+2026-09-11 21:56:28,012 - INFO - Iteration 12: Program 2fbda90e-7416-4555-ba13-4b432baadf83 (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 226.22s
+2026-09-11 21:56:28,012 - INFO - Metrics: validity=1.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 21:57:03,551 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 2} (fitness: 0.460 -> 0.693)
+2026-09-11 21:57:03,551 - INFO - Iteration 13: Program 197d9be5-21ac-41d9-8772-9b84b09e6c5d (parent: 1af3d762-b4c9-4b5f-b2bd-1e74ab80553f) completed in 208.95s
+2026-09-11 21:57:03,551 - INFO - Metrics: validity=1.0000, sum_radii=1.8270, target_ratio=0.6934, combined_score=0.6934, eval_time=0.0788
+2026-09-11 22:00:15,641 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 1}
+2026-09-11 22:00:15,642 - INFO - Island 0 MAP-Elites coverage reached 10.0% (10/100 cells)
+2026-09-11 22:00:15,642 - INFO - New best program 122ab3c6-a1ce-470c-b6b4-3d3d872eb832 replaces fddd64a1-f05d-4a23-a18d-6d867f9b07af (combined_score: 0.8192 → 0.8200, +0.0008)
+2026-09-11 22:00:15,642 - INFO - Iteration 15: Program 122ab3c6-a1ce-470c-b6b4-3d3d872eb832 (parent: df328176-5f97-4873-92e7-60118276c855) completed in 192.09s
+2026-09-11 22:00:15,642 - INFO - Metrics: validity=1.0000, sum_radii=2.1607, target_ratio=0.8200, combined_score=0.8200, eval_time=0.1042
+2026-09-11 22:00:15,642 - INFO - 🌟 New best solution found at iteration 15: 122ab3c6-a1ce-470c-b6b4-3d3d872eb832
+2026-09-11 22:00:43,320 - INFO - Iteration 14: Program 4fd76be5-cc60-451a-b648-5912fe7a8a3a (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 255.30s
+2026-09-11 22:00:43,321 - INFO - Metrics: validity=1.0000, sum_radii=2.1259, target_ratio=0.8068, combined_score=0.8068, eval_time=0.0967
+2026-09-11 22:03:22,052 - INFO - Iteration 16: Program 96a50512-d037-46a2-af75-e07ce75652d4 (parent: 1af3d762-b4c9-4b5f-b2bd-1e74ab80553f) completed in 186.42s
+2026-09-11 22:03:22,052 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-11 22:04:53,726 - INFO - Iteration 17: Program f6cc1b1f-c193-4ff4-aec8-74a608e0d609 (parent: 25a2a3c5-bec2-4954-9f30-1b19314a75b7) completed in 250.41s
+2026-09-11 22:04:53,726 - INFO - Metrics: validity=1.0000, sum_radii=2.1245, target_ratio=0.8063, combined_score=0.8063, eval_time=0.0840
+2026-09-11 22:07:00,229 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.798 -> 0.820)
+2026-09-11 22:07:00,229 - INFO - Iteration 18: Program 99142d0f-3714-46a7-9085-03088dc2500a (parent: 25a2a3c5-bec2-4954-9f30-1b19314a75b7) completed in 218.18s
+2026-09-11 22:07:00,229 - INFO - Metrics: validity=1.0000, sum_radii=2.1595, target_ratio=0.8195, combined_score=0.8195, eval_time=0.0866
+2026-09-11 22:07:04,155 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.000 -> 0.820)
+2026-09-11 22:07:04,155 - INFO - Iteration 19: Program 62e506fd-868b-47a5-a9cc-40dba31f5ec5 (parent: 106edd6d-a441-4d76-a6ec-fbfba417b601) completed in 130.43s
+2026-09-11 22:07:04,155 - INFO - Metrics: validity=1.0000, sum_radii=2.1607, target_ratio=0.8200, combined_score=0.8200, eval_time=0.0624
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpoyjxgrxo.py
+Calling run_packing()...
+Error in subprocess: invalid index to scalar variable.
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo9lo0fdl.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo9lo0fdl.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpoyjxgrxo.py", line 47, in run_packing
+    centers, radii, sum_radii = construct_packing()
+                                ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpoyjxgrxo.py", line 24, in construct_packing
+    radii = compute_max_radii(centers)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpoyjxgrxo.py", line 39, in compute_max_radii
+    if r[i] + r[j] > d[i, j]:
+                     ~^^^^^^
+IndexError: invalid index to scalar variable.
+
+Stage 1 evaluation failed: Program execution failed: invalid index to scalar variable.
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: invalid index to scalar variable.
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_0jakp42.py
+Calling run_packing()...
+Error in subprocess: index 23 is out of bounds for axis 0 with size 23
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmppuwxl8v5.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmppuwxl8v5.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_0jakp42.py", line 48, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_0jakp42.py", line 36, in construct_packing
+    d = np.hypot(centers[i, 0] - centers[j, 0],
+                                ~~~~~~~^^^^^^
+IndexError: index 23 is out of bounds for axis 0 with size 23
+
+Stage 1 evaluation failed: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptwxacvx3.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.2607475683444562
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8hqseh1s.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwkkkk26g.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.947999999999999
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz9apf9oj.py.results
+
+Circle 10 has negative radius -0.10750000000000015
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpask2ct1k.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1029657317302837
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqk2m_ge9.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpask2ct1k.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1029657317302837
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0b1745hs.py.results
+
+Evaluation: valid=True, sum_radii=2.102966, target=2.635, ratio=0.798089, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpj3dx3hib.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 0.0
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpegc7n74y.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpt54jey4n.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.125883022280458
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpukgskamx.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpt54jey4n.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.125883022280458
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpd3uoemc6.py.results
+
+Evaluation: valid=True, sum_radii=2.125883, target=2.635, ratio=0.806787, time=0.10s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyc45p58g.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.124525558529114
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzkclo71u.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyc45p58g.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.124525558529114
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfo_sy7yg.py.results
+
+Evaluation: valid=True, sum_radii=2.124526, target=2.635, ratio=0.806272, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpquq6s8eb.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpn0ch3cd_.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpquq6s8eb.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyz5sgom1.py.results
+
+Evaluation: valid=True, sum_radii=2.160733, target=2.635, ratio=0.820013, time=0.06s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl6p3mna0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1211878747160338
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnmvswnwz.py.results
+2026-09-11 22:09:53,001 - INFO - Iteration 21: Program 8dfda7e6-7862-4737-8953-5ebd20302457 (parent: 106edd6d-a441-4d76-a6ec-fbfba417b601) completed in 168.84s
+2026-09-11 22:09:53,001 - INFO - Metrics: validity=1.0000, sum_radii=2.1212, target_ratio=0.8050, combined_score=0.8050, eval_time=0.0831
+2026-09-11 22:10:15,760 - INFO - Iteration 20: Program 738c415c-37c7-41e0-beab-a839df77615e (parent: df328176-5f97-4873-92e7-60118276c855) completed in 195.52s
+2026-09-11 22:10:15,760 - INFO - Metrics: validity=1.0000, sum_radii=2.1449, target_ratio=0.8140, combined_score=0.8140, eval_time=0.0752
+2026-09-11 22:10:15,760 - INFO - Checkpoint interval reached at iteration 20
+2026-09-11 22:10:15,761 - INFO - Island Status:
+2026-09-11 22:10:15,761 - INFO -  * Island 0: 17 programs, best=0.8200, avg=0.5921, diversity=277.65, gen=21 (best: 122ab3c6-a1ce-470c-b6b4-3d3d872eb832)
+2026-09-11 22:10:15,766 - INFO - Saved database with 17 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_20
+2026-09-11 22:10:15,767 - INFO - Saved best program at checkpoint 20 with metrics: validity=1.0000, sum_radii=2.1607, target_ratio=0.8200, combined_score=0.8200, eval_time=0.1042
+2026-09-11 22:10:15,767 - INFO - Saved checkpoint at iteration 20 to checkpoints/circle_packing_run2/checkpoints/checkpoint_20
+2026-09-11 22:12:14,491 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 1}
+2026-09-11 22:12:14,492 - INFO - Iteration 22: Program b32c7b6e-331f-43a9-9572-2ab28a73a7bc (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 141.50s
+2026-09-11 22:12:14,492 - INFO - Metrics: validity=1.0000, sum_radii=2.1607, target_ratio=0.8200, combined_score=0.8200, eval_time=0.0839
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxxtt07xf.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.3190889834697566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpb8_i8aiy.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxxtt07xf.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.3190889834697566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgfuw8sut.py.results
+
+Evaluation: valid=True, sum_radii=1.319089, target=2.635, ratio=0.500603, time=0.07s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1ll0jlo_.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.6999667586930163
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp50a8tq2c.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1ll0jlo_.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.6999667586930163
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpq3ui06rg.py.results
+
+Evaluation: valid=True, sum_radii=1.699967, target=2.635, ratio=0.645149, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpn3o2_599.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.2130407560111285
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmplyhwjnr2.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphq994w0j.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1586656947271097
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7sy4pg3_.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphq994w0j.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1586656947271097
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvdbzy7pm.py.results
+
+Evaluation: valid=True, sum_radii=2.158666, target=2.635, ratio=0.819228, time=0.07s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpw940_7j4.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.1549455033631475
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpka_8j51v.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_y248l1z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.105921348603443
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpicoeftii.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_y248l1z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.105921348603443
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpg0rtvn63.py.results
+
+Evaluation: valid=True, sum_radii=2.105921, target=2.635, ratio=0.799211, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8tccfg9w.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.827
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgzk5f_5g.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8tccfg9w.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.827
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpq_w54_57.py.results
+
+Evaluation: valid=True, sum_radii=1.827000, target=2.635, ratio=0.693359, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp4ksamdez.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp2b20o1sy.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp4ksamdez.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo2os1qeb.py.results
+
+Evaluation: valid=True, sum_radii=2.160733, target=2.635, ratio=0.820013, time=0.10s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_m5jmlhf.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.5117200570246572
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphd0unmd6.py.results
+
+Circle 5 has negative radius -0.09000000000000008
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphgjifq8t.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.159501919499238
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp4lida6_g.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphgjifq8t.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.159501919499238
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvg4bh7uu.py.results
+
+Evaluation: valid=True, sum_radii=2.159502, target=2.635, ratio=0.819545, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp2dvdtsra.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1449399309113306
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9vopdmct.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp2dvdtsra.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1449399309113306
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_dkv1hwx.py.results
+
+Evaluation: valid=True, sum_radii=2.144940, target=2.635, ratio=0.814019, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvq1u9z25.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.011007470751887
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpr5r23ojb.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvq1u9z25.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.011007470751887
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpffhe0akq.py.results
+2026-09-11 22:13:24,901 - INFO - Iteration 23: Program bec57c09-b9e9-4cc8-98c4-7371932e1970 (parent: 99142d0f-3714-46a7-9085-03088dc2500a) completed in 189.15s
+2026-09-11 22:13:24,901 - INFO - Metrics: validity=1.0000, sum_radii=2.0110, target_ratio=0.7632, combined_score=0.7632, eval_time=0.0864
+2026-09-11 22:13:41,047 - INFO - Iteration 24: Program 23529637-cac1-4ba0-b3a4-cc1566158af7 (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 86.55s
+2026-09-11 22:13:41,047 - INFO - Metrics: validity=1.0000, sum_radii=2.1607, target_ratio=0.8200, combined_score=0.8200, eval_time=0.0846
+2026-09-11 22:17:22,864 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.820 -> 0.825)
+2026-09-11 22:17:22,864 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:17:22,864 - INFO - Population size after cleanup: 20
+2026-09-11 22:17:22,864 - INFO - New best program a901d0a6-afac-4a40-94ab-c2556477f202 replaces 122ab3c6-a1ce-470c-b6b4-3d3d872eb832 (combined_score: 0.8200 → 0.8249, +0.0049)
+2026-09-11 22:17:22,864 - INFO - Iteration 26: Program a901d0a6-afac-4a40-94ab-c2556477f202 (parent: 4fd76be5-cc60-451a-b648-5912fe7a8a3a) completed in 221.82s
+2026-09-11 22:17:22,864 - INFO - Metrics: validity=1.0000, sum_radii=2.1737, target_ratio=0.8249, combined_score=0.8249, eval_time=0.0854
+2026-09-11 22:17:22,864 - INFO - 🌟 New best solution found at iteration 26: a901d0a6-afac-4a40-94ab-c2556477f202
+2026-09-11 22:18:18,967 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.820 -> 0.851)
+2026-09-11 22:18:18,967 - INFO - New best program e988cd3b-b5e1-4e58-b316-961e80b014e2 replaces a901d0a6-afac-4a40-94ab-c2556477f202 (combined_score: 0.8249 → 0.8510, +0.0260)
+2026-09-11 22:18:18,967 - INFO - Iteration 25: Program e988cd3b-b5e1-4e58-b316-961e80b014e2 (parent: 122ab3c6-a1ce-470c-b6b4-3d3d872eb832) completed in 294.07s
+2026-09-11 22:18:18,967 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0748
+2026-09-11 22:18:18,967 - INFO - 🌟 New best solution found at iteration 25: e988cd3b-b5e1-4e58-b316-961e80b014e2
+2026-09-11 22:20:12,602 - INFO - Iteration 27: Program 4e85f555-29f5-4b39-b91b-5d6b65d14255 (parent: ee4849aa-7562-4af7-8c71-49e4f2327a7c) completed in 169.73s
+2026-09-11 22:20:12,602 - INFO - Metrics: validity=1.0000, sum_radii=1.8605, target_ratio=0.7061, combined_score=0.7061, eval_time=0.0829
+2026-09-11 22:21:12,989 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:21:12,989 - INFO - Population size after cleanup: 20
+2026-09-11 22:21:12,989 - INFO - Iteration 28: Program deb7c748-0227-40ac-8b5c-b8fa46721275 (parent: 23529637-cac1-4ba0-b3a4-cc1566158af7) completed in 174.02s
+2026-09-11 22:21:12,989 - INFO - Metrics: validity=1.0000, sum_radii=2.1356, target_ratio=0.8105, combined_score=0.8105, eval_time=0.0831
+2026-09-11 22:23:43,224 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:23:43,224 - INFO - Population size after cleanup: 20
+2026-09-11 22:23:43,224 - INFO - Iteration 29: Program 625bbfed-6f30-4317-9511-aad882a80e11 (parent: 738c415c-37c7-41e0-beab-a839df77615e) completed in 210.62s
+2026-09-11 22:23:43,224 - INFO - Metrics: validity=1.0000, sum_radii=2.0886, target_ratio=0.7926, combined_score=0.7926, eval_time=0.0829
+2026-09-11 22:24:31,374 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:24:31,374 - INFO - Population size after cleanup: 20
+2026-09-11 22:24:31,374 - INFO - Iteration 30: Program 57338d37-65a4-4fa8-9a8c-fa25dfabf8ee (parent: 122ab3c6-a1ce-470c-b6b4-3d3d872eb832) completed in 198.39s
+2026-09-11 22:24:31,374 - INFO - Metrics: validity=1.0000, sum_radii=2.1479, target_ratio=0.8152, combined_score=0.8152, eval_time=0.0829
+2026-09-11 22:24:31,374 - INFO - Checkpoint interval reached at iteration 30
+2026-09-11 22:24:31,374 - INFO - Island Status:
+2026-09-11 22:24:31,374 - INFO -  * Island 0: 20 programs, best=0.8510, avg=0.7243, diversity=289.15, gen=30 (best: e988cd3b-b5e1-4e58-b316-961e80b014e2)
+2026-09-11 22:24:31,380 - INFO - Saved database with 20 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_30
+2026-09-11 22:24:31,381 - INFO - Saved best program at checkpoint 30 with metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0748
+2026-09-11 22:24:31,381 - INFO - Saved checkpoint at iteration 30 to checkpoints/circle_packing_run2/checkpoints/checkpoint_30
+2026-09-11 22:27:32,827 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:27:32,827 - INFO - Population size after cleanup: 20
+2026-09-11 22:27:32,827 - INFO - Iteration 32: Program 9f9f5b3b-f996-4887-bb5f-d95dfaf085e2 (parent: 9cc950e8-07c3-4bd0-a171-a2745f98e35c) completed in 181.44s
+2026-09-11 22:27:32,827 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0750
+2026-09-11 22:28:39,305 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.478 -> 0.825)
+2026-09-11 22:28:39,305 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:28:39,306 - INFO - Population size after cleanup: 20
+2026-09-11 22:28:39,306 - INFO - Iteration 31: Program c75aa987-9965-47ff-bd71-96d2bc1f5357 (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 296.09s
+2026-09-11 22:28:39,306 - INFO - Metrics: validity=1.0000, sum_radii=2.1742, target_ratio=0.8251, combined_score=0.8251, eval_time=0.0769
+2026-09-11 22:30:31,781 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:30:31,781 - INFO - Population size after cleanup: 20
+2026-09-11 22:30:31,781 - INFO - Iteration 34: Program 4831788b-daa3-4510-b679-6ffe27ca9c3f (parent: e66d8898-2f9f-4984-8e4c-268533f60eac) completed in 112.47s
+2026-09-11 22:30:31,781 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0841
+2026-09-11 22:31:03,892 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.820 -> 0.846)
+2026-09-11 22:31:03,892 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:31:03,892 - INFO - Population size after cleanup: 20
+2026-09-11 22:31:03,892 - INFO - Iteration 33: Program 5238adaf-48a9-401b-8dba-f6bb3fe8d60a (parent: 4fd76be5-cc60-451a-b648-5912fe7a8a3a) completed in 211.06s
+2026-09-11 22:31:03,892 - INFO - Metrics: validity=1.0000, sum_radii=2.2303, target_ratio=0.8464, combined_score=0.8464, eval_time=0.0849
+2026-09-11 22:32:36,399 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.825 -> 0.851)
+2026-09-11 22:32:36,399 - INFO - Iteration 35: Program 54632388-9adc-4958-951d-e16dc6d5fea1 (parent: deb7c748-0227-40ac-8b5c-b8fa46721275) completed in 124.62s
+2026-09-11 22:32:36,399 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0838
+2026-09-11 22:35:11,633 - INFO - Iteration 37: Program dca89a9d-4bc8-4a7c-beb1-6eb74c7ee443 (parent: e66d8898-2f9f-4984-8e4c-268533f60eac) completed in 155.23s
+2026-09-11 22:35:11,633 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0835
+2026-09-11 22:36:07,473 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:36:07,473 - INFO - Population size after cleanup: 20
+2026-09-11 22:36:07,473 - INFO - Iteration 36: Program f91aacf8-91cb-4be2-86b4-2920227ad3c0 (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 303.59s
+2026-09-11 22:36:07,473 - INFO - Metrics: validity=1.0000, sum_radii=2.1826, target_ratio=0.8283, combined_score=0.8283, eval_time=0.0848
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl6p3mna0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1211878747160338
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1tvabsta.py.results
+
+Evaluation: valid=True, sum_radii=2.121188, target=2.635, ratio=0.805005, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpdxu_ahap.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptjechx71.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpdxu_ahap.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpp96643kn.py.results
+
+Evaluation: valid=True, sum_radii=2.160733, target=2.635, ratio=0.820013, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpipvb5e95.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa8sph1ub.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpipvb5e95.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.160733480043292
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpjw6x1ypn.py.results
+
+Evaluation: valid=True, sum_radii=2.160733, target=2.635, ratio=0.820013, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpv513mzo0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1737248880060767
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpudpf2hak.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpv513mzo0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1737248880060767
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9o6n6_tn.py.results
+
+Evaluation: valid=True, sum_radii=2.173725, target=2.635, ratio=0.824943, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkkt483qr.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.8604794708332428
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7fab0gs6.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkkt483qr.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.8604794708332428
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxoilvitl.py.results
+
+Evaluation: valid=True, sum_radii=1.860479, target=2.635, ratio=0.706064, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmppygl569z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.088622519959452
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpznk20ko2.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmppygl569z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.088622519959452
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1xdvfr3u.py.results
+
+Evaluation: valid=True, sum_radii=2.088623, target=2.635, ratio=0.792646, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwj5k1h_q.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1742475024003363
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpty2znep8.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpwj5k1h_q.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1742475024003363
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnk60cat4.py.results
+
+Evaluation: valid=True, sum_radii=2.174248, target=2.635, ratio=0.825141, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpuvxnexdm.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpb4d2y2os.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpuvxnexdm.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprik4w115.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprhjpgzd6.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9u8twic5.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprhjpgzd6.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfl312kuo.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzi4u6cee.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpjtyxbyjl.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzi4u6cee.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp53k7cqqw.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvs4kl53s.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.232646176368175
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpjsaa4oze.py.results
+2026-09-11 22:38:15,642 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:38:15,642 - INFO - Population size after cleanup: 20
+2026-09-11 22:38:15,642 - INFO - Iteration 38: Program 047c4038-3aab-4609-b19d-0c8140f02c82 (parent: e66d8898-2f9f-4984-8e4c-268533f60eac) completed in 184.01s
+2026-09-11 22:38:15,642 - INFO - Metrics: validity=1.0000, sum_radii=2.2326, target_ratio=0.8473, combined_score=0.8473, eval_time=0.0848
+2026-09-11 22:39:13,748 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.851 -> 0.860)
+2026-09-11 22:39:13,748 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:39:13,748 - INFO - Population size after cleanup: 20
+2026-09-11 22:39:13,748 - INFO - Cleaned up 1 stale island best program references
+2026-09-11 22:39:13,748 - INFO - New best program d9c60c10-08d6-4bc7-a2ef-90b72faa5b19 replaces e988cd3b-b5e1-4e58-b316-961e80b014e2 (combined_score: 0.8510 → 0.8604, +0.0094)
+2026-09-11 22:39:13,749 - INFO - Iteration 39: Program d9c60c10-08d6-4bc7-a2ef-90b72faa5b19 (parent: fddd64a1-f05d-4a23-a18d-6d867f9b07af) completed in 186.26s
+2026-09-11 22:39:13,749 - INFO - Metrics: validity=1.0000, sum_radii=2.2672, target_ratio=0.8604, combined_score=0.8604, eval_time=0.0825
+2026-09-11 22:39:13,749 - INFO - 🌟 New best solution found at iteration 39: d9c60c10-08d6-4bc7-a2ef-90b72faa5b19
+2026-09-11 22:40:53,208 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.846 -> 0.851)
+2026-09-11 22:40:53,208 - INFO - Iteration 41: Program 967580f8-3225-4167-929c-f9dc27cd0e1b (parent: 197d9be5-21ac-41d9-8772-9b84b09e6c5d) completed in 99.46s
+2026-09-11 22:40:53,208 - INFO - Metrics: validity=1.0000, sum_radii=2.2424, target_ratio=0.8510, combined_score=0.8510, eval_time=0.0835
+2026-09-11 22:43:13,016 - INFO - Iteration 40: Program 489a1577-8af4-47aa-aeee-b0f3739071c4 (parent: 2fbda90e-7416-4555-ba13-4b432baadf83) completed in 297.37s
+2026-09-11 22:43:13,016 - INFO - Metrics: validity=1.0000, sum_radii=2.2086, target_ratio=0.8382, combined_score=0.8382, eval_time=0.0826
+2026-09-11 22:43:13,016 - INFO - Checkpoint interval reached at iteration 40
+2026-09-11 22:43:13,016 - INFO - Island Status:
+2026-09-11 22:43:13,016 - INFO -  * Island 0: 20 programs, best=0.8604, avg=0.7591, diversity=226.77, gen=41 (best: d9c60c10-08d6-4bc7-a2ef-90b72faa5b19)
+2026-09-11 22:43:13,022 - INFO - Saved database with 20 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_40
+2026-09-11 22:43:13,022 - INFO - Saved best program at checkpoint 40 with metrics: validity=1.0000, sum_radii=2.2672, target_ratio=0.8604, combined_score=0.8604, eval_time=0.0825
+2026-09-11 22:43:13,022 - INFO - Saved checkpoint at iteration 40 to checkpoints/circle_packing_run2/checkpoints/checkpoint_40
+2026-09-11 22:43:34,937 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:43:34,937 - INFO - Population size after cleanup: 20
+2026-09-11 22:43:34,937 - INFO - Iteration 42: Program 8fef7fc3-d010-4e75-9dec-a32a08cd8710 (parent: c75aa987-9965-47ff-bd71-96d2bc1f5357) completed in 161.74s
+2026-09-11 22:43:34,937 - INFO - Metrics: validity=1.0000, sum_radii=2.1473, target_ratio=0.8149, combined_score=0.8149, eval_time=0.0762
+2026-09-11 22:45:31,373 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:45:31,373 - INFO - Population size after cleanup: 20
+2026-09-11 22:45:31,373 - INFO - Iteration 43: Program 93cbcce5-b93a-449b-a281-20b8c1fe3dbc (parent: 5238adaf-48a9-401b-8dba-f6bb3fe8d60a) completed in 138.36s
+2026-09-11 22:45:31,373 - INFO - Metrics: validity=1.0000, sum_radii=2.1790, target_ratio=0.8269, combined_score=0.8269, eval_time=0.0871
+
+Evaluation: valid=True, sum_radii=2.011007, target=2.635, ratio=0.763191, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptnd1wh6i.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6s0ytyk4.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptnd1wh6i.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvz5g5qor.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.07s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmk3j6_88.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.135614899609342
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptlwd_h8p.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmk3j6_88.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.135614899609342
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpuk2a_qll.py.results
+
+Evaluation: valid=True, sum_radii=2.135615, target=2.635, ratio=0.810480, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpluaqfoor.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1479391301968005
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnhpfhtgh.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpluaqfoor.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1479391301968005
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp67v63lbx.py.results
+
+Evaluation: valid=True, sum_radii=2.147939, target=2.635, ratio=0.815157, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpaw5uc3l2.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfdq6nghc.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpaw5uc3l2.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp08obvn6o.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6w0bohw0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2303130008596566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpf1p1x0lj.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6w0bohw0.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2303130008596566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpe15i1ck7.py.results
+
+Evaluation: valid=True, sum_radii=2.230313, target=2.635, ratio=0.846419, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa5gm7c7c.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1826254063610935
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa06bvpfp.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa5gm7c7c.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1826254063610935
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpv0ox4pm5.py.results
+
+Evaluation: valid=True, sum_radii=2.182625, target=2.635, ratio=0.828321, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8aygmrs9.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2671681468984235
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvlljtf3f.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8aygmrs9.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2671681468984235
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp3oj48wci.py.results
+
+Evaluation: valid=True, sum_radii=2.267168, target=2.635, ratio=0.860405, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpliq_1ntj.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpj3g712w_.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpliq_1ntj.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2423620150492902
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcee74rgg.py.results
+
+Evaluation: valid=True, sum_radii=2.242362, target=2.635, ratio=0.850991, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0rewo1f7.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.147310499468859
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpdu027nh2.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0rewo1f7.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.147310499468859
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpn7wp0xc8.py.results
+
+Evaluation: valid=True, sum_radii=2.147310, target=2.635, ratio=0.814919, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpniqbov_v.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1933378101972183
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpbholnt_4.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpniqbov_v.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.1933378101972183
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl4awrfm3.py.results
+2026-09-11 22:45:39,844 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:45:39,844 - INFO - Population size after cleanup: 20
+2026-09-11 22:45:39,844 - INFO - Iteration 44: Program c25ca072-24a3-4fda-925b-b2b64279c878 (parent: df328176-5f97-4873-92e7-60118276c855) completed in 124.90s
+2026-09-11 22:45:39,844 - INFO - Metrics: validity=1.0000, sum_radii=2.1933, target_ratio=0.8324, combined_score=0.8324, eval_time=0.0736
+2026-09-11 22:49:17,278 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.851 -> 0.859)
+2026-09-11 22:49:17,278 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:49:17,278 - INFO - Population size after cleanup: 20
+2026-09-11 22:49:17,278 - INFO - Iteration 45: Program ffa0ed1d-c645-4285-9c89-9aaf004dd8d5 (parent: 738c415c-37c7-41e0-beab-a839df77615e) completed in 225.90s
+2026-09-11 22:49:17,278 - INFO - Metrics: validity=1.0000, sum_radii=2.2622, target_ratio=0.8585, combined_score=0.8585, eval_time=0.0819
+2026-09-11 22:49:24,899 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 2} (fitness: 0.693 -> 0.857)
+2026-09-11 22:49:24,900 - INFO - Iteration 46: Program 1bda8b51-4440-4d85-ba76-56ae2d83d633 (parent: 54632388-9adc-4958-951d-e16dc6d5fea1) completed in 225.06s
+2026-09-11 22:49:24,900 - INFO - Metrics: validity=1.0000, sum_radii=2.2580, target_ratio=0.8569, combined_score=0.8569, eval_time=0.0660
+2026-09-11 22:54:20,512 - INFO - Iteration 48: Program fcfa0c61-de5e-445f-ba1e-f3de0d8cc342 (parent: 54632388-9adc-4958-951d-e16dc6d5fea1) completed in 295.61s
+2026-09-11 22:54:20,512 - INFO - Metrics: validity=1.0000, sum_radii=1.7972, target_ratio=0.6821, combined_score=0.6821, eval_time=0.0740
+2026-09-11 22:56:00,470 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.859 -> 0.909)
+2026-09-11 22:56:00,470 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 22:56:00,470 - INFO - Population size after cleanup: 20
+2026-09-11 22:56:00,470 - INFO - New best program 0880cc9e-c5ca-4d28-8572-9de60fbdebe3 replaces d9c60c10-08d6-4bc7-a2ef-90b72faa5b19 (combined_score: 0.8604 → 0.9089, +0.0485)
+2026-09-11 22:56:00,470 - INFO - Iteration 47: Program 0880cc9e-c5ca-4d28-8572-9de60fbdebe3 (parent: 93cbcce5-b93a-449b-a281-20b8c1fe3dbc) completed in 403.19s
+2026-09-11 22:56:00,470 - INFO - Metrics: validity=1.0000, sum_radii=2.3950, target_ratio=0.9089, combined_score=0.9089, eval_time=0.0742
+2026-09-11 22:56:00,470 - INFO - 🌟 New best solution found at iteration 47: 0880cc9e-c5ca-4d28-8572-9de60fbdebe3
+2026-09-11 22:59:36,805 - INFO - Iteration 49: Program ded157cd-40df-4341-a87d-2520c4f4adef (parent: 122ab3c6-a1ce-470c-b6b4-3d3d872eb832) completed in 316.29s
+2026-09-11 22:59:36,805 - INFO - Metrics: validity=1.0000, sum_radii=2.2121, target_ratio=0.8395, combined_score=0.8395, eval_time=0.0748
+2026-09-11 23:00:38,434 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.825 -> 0.835)
+2026-09-11 23:00:38,434 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-11 23:00:38,434 - INFO - Population size after cleanup: 20
+2026-09-11 23:00:38,435 - INFO - Performing migration at iteration 50
+2026-09-11 23:00:38,435 - INFO - Island Status:
+2026-09-11 23:00:38,435 - INFO -  * Island 0: 20 programs, best=0.9089, avg=0.7731, diversity=250.67, gen=50 (best: 0880cc9e-c5ca-4d28-8572-9de60fbdebe3)
+2026-09-11 23:00:38,435 - INFO - Iteration 50: Program ae60e8fb-dfe6-42d0-8224-663c47411034 (parent: 9f9f5b3b-f996-4887-bb5f-d95dfaf085e2) completed in 277.97s
+2026-09-11 23:00:38,435 - INFO - Metrics: validity=1.0000, sum_radii=2.1996, target_ratio=0.8348, combined_score=0.8348, eval_time=0.0804
+2026-09-11 23:00:38,435 - INFO - Checkpoint interval reached at iteration 50
+2026-09-11 23:00:38,435 - INFO - Island Status:
+2026-09-11 23:00:38,435 - INFO -  * Island 0: 20 programs, best=0.9089, avg=0.7731, diversity=250.67, gen=50 (best: 0880cc9e-c5ca-4d28-8572-9de60fbdebe3)
+2026-09-11 23:00:38,440 - INFO - Saved database with 20 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+2026-09-11 23:00:38,440 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3950, target_ratio=0.9089, combined_score=0.9089, eval_time=0.0742
+2026-09-11 23:00:38,440 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+2026-09-11 23:00:38,440 - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-09-11 23:00:38,444 - INFO - Saved database with 20 programs to checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+2026-09-11 23:00:38,444 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3950, target_ratio=0.9089, combined_score=0.9089, eval_time=0.0742
+2026-09-11 23:00:38,444 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+2026-09-11 23:00:38,449 - INFO - Stopped process pool
+2026-09-11 23:00:38,450 - INFO - Using tracked best program: 0880cc9e-c5ca-4d28-8572-9de60fbdebe3
+2026-09-11 23:00:38,450 - INFO - Evolution complete. Best program has metrics: validity=1.0000, sum_radii=2.3950, target_ratio=0.9089, combined_score=0.9089, eval_time=0.0742
+2026-09-11 23:00:38,450 - INFO - Saved best program to checkpoints/circle_packing_run2/best/best_program.py with program info to checkpoints/circle_packing_run2/best/best_program_info.json
+
+Evolution complete!
+Best program metrics:
+  validity: 1.0000
+  sum_radii: 2.3950
+  target_ratio: 0.9089
+  combined_score: 0.9089
+  eval_time: 0.0742
+
+Latest checkpoint saved at: checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+To resume, use: --checkpoint checkpoints/circle_packing_run2/checkpoints/checkpoint_50
+2026-09-12 00:30:41,166 - INFO - Logging to checkpoints/circle_packing_run3/logs/openevolve_20260912_003041.log
+2026-09-12 00:30:41,181 - INFO - Set random seed to 42 for reproducibility
+2026-09-12 00:30:41,196 - INFO - Initialized OpenAI LLM with model: qwen3.6-35b-a3b
+2026-09-12 00:30:41,196 - INFO - Initialized LLM ensemble with models: qwen3.6-35b-a3b (weight: 1.00)
+2026-09-12 00:30:41,197 - INFO - Initialized prompt sampler
+2026-09-12 00:30:41,197 - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-09-12 00:30:41,197 - INFO - Initialized program database with 0 programs
+2026-09-12 00:30:41,197 - INFO - Successfully loaded evaluation function from agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-12 00:30:41,197 - INFO - Initialized evaluator with agents/vendor/openevolve/examples/circle_packing/evaluator.py
+2026-09-12 00:30:41,197 - INFO - Initialized OpenEvolve with agents/vendor/openevolve/examples/circle_packing/initial_program.py
+2026-09-12 00:30:41,197 - INFO - Adding initial program to database
+2026-09-12 00:30:41,238 - INFO - Evaluated program 8abdd700-edba-4cda-8cf0-c4db1595b71e in 0.04s: validity=1.0000, sum_radii=0.9598, target_ratio=0.3642, combined_score=0.3642
+2026-09-12 00:30:41,238 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-09-12 00:30:41,240 - INFO - Initialized process parallel controller with 2 workers
+2026-09-12 00:30:41,240 - INFO - Set max None tasks per child
+2026-09-12 00:30:41,240 - INFO - Started process pool with 2 processes
+2026-09-12 00:30:41,240 - INFO - Using island-based evolution with 1 islands
+2026-09-12 00:30:41,240 - INFO - Island Status:
+2026-09-12 00:30:41,240 - INFO -  * Island 0: 1 programs, best=0.3642, avg=0.3642, diversity=0.00, gen=0 (best: 8abdd700-edba-4cda-8cf0-c4db1595b71e)
+2026-09-12 00:30:41,240 - INFO - Starting process-based evolution from iteration 1 for 50 iterations (total: 51)
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzdldw296.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 0.9597642169962064
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpusal7wsg.py.results
+
+2026-09-12 00:30:41,243 - INFO - Early stopping disabled
+2026-09-12 00:33:32,753 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 5}
+2026-09-12 00:33:32,753 - INFO - New best program be48cdc2-98c8-4af5-81a8-8e8019797de8 replaces 8abdd700-edba-4cda-8cf0-c4db1595b71e (combined_score: 0.3642 → 0.5006, +0.1364)
+2026-09-12 00:33:32,753 - INFO - Iteration 1: Program be48cdc2-98c8-4af5-81a8-8e8019797de8 (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 171.21s
+2026-09-12 00:33:32,753 - INFO - Metrics: validity=1.0000, sum_radii=1.3191, target_ratio=0.5006, combined_score=0.5006, eval_time=0.0676
+2026-09-12 00:33:32,753 - INFO - 🌟 New best solution found at iteration 1: be48cdc2-98c8-4af5-81a8-8e8019797de8
+2026-09-12 00:34:24,379 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 0}
+2026-09-12 00:34:24,379 - INFO - Iteration 2: Program 196e4641-1b18-4aec-a4b5-8ce6c27a3683 (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 222.83s
+2026-09-12 00:34:24,379 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: invalid index to scalar variable.
+2026-09-12 00:37:20,110 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 0}
+2026-09-12 00:37:20,110 - INFO - Iteration 3: Program c2a3fa12-c59a-4869-91b3-20b4bca8c7cd (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 227.35s
+2026-09-12 00:37:20,110 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 00:38:33,767 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 0}
+2026-09-12 00:38:33,767 - INFO - Iteration 4: Program cac0ce9c-0f25-4658-93da-dd6149073d42 (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 249.39s
+2026-09-12 00:38:33,767 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 16 is out of bounds for axis 0 with size 16
+2026-09-12 00:41:03,144 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 5} (fitness: 0.501 -> 0.768)
+2026-09-12 00:41:03,144 - INFO - New best program c0f1b609-a04a-45b0-b0c9-407df69c2957 replaces be48cdc2-98c8-4af5-81a8-8e8019797de8 (combined_score: 0.5006 → 0.7683, +0.2677)
+2026-09-12 00:41:03,144 - INFO - Iteration 5: Program c0f1b609-a04a-45b0-b0c9-407df69c2957 (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 223.03s
+2026-09-12 00:41:03,144 - INFO - Metrics: validity=1.0000, sum_radii=2.0245, target_ratio=0.7683, combined_score=0.7683, eval_time=0.0866
+2026-09-12 00:41:03,144 - INFO - 🌟 New best solution found at iteration 5: c0f1b609-a04a-45b0-b0c9-407df69c2957
+2026-09-12 00:42:33,950 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 2, 'diversity': 1}
+2026-09-12 00:42:33,950 - INFO - Iteration 6: Program e677b20e-5fcd-4bf2-bfdd-633500ba39e8 (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 240.18s
+2026-09-12 00:42:33,950 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: index 23 is out of bounds for axis 0 with size 23
+2026-09-12 00:44:20,241 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 1, 'diversity': 1}
+2026-09-12 00:44:20,241 - INFO - Iteration 7: Program 219b085b-9343-40f0-b010-c3d3ff1cf032 (parent: 196e4641-1b18-4aec-a4b5-8ce6c27a3683) completed in 197.11s
+2026-09-12 00:44:20,241 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: name 'sum_radis' is not defined
+2026-09-12 00:46:45,393 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 0}
+2026-09-12 00:46:45,393 - INFO - Iteration 9: Program 302252ea-d6e0-4c35-9d2f-501251a6179c (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 145.15s
+2026-09-12 00:46:45,393 - INFO - Metrics: validity=1.0000, sum_radii=1.7447, target_ratio=0.6621, combined_score=0.6621, eval_time=0.0850
+2026-09-12 00:46:57,489 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.000 -> 0.490)
+2026-09-12 00:46:57,490 - INFO - Iteration 8: Program 48278811-c3bb-4b1c-a04f-da42239286cc (parent: 8abdd700-edba-4cda-8cf0-c4db1595b71e) completed in 263.54s
+2026-09-12 00:46:57,490 - INFO - Metrics: validity=1.0000, sum_radii=1.2911, target_ratio=0.4900, combined_score=0.4900
+2026-09-12 00:50:53,228 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 2}
+2026-09-12 00:50:53,228 - INFO - Iteration 10: Program fc724708-2682-4cee-9f66-de42513c9e14 (parent: c0f1b609-a04a-45b0-b0c9-407df69c2957) completed in 247.83s
+2026-09-12 00:50:53,228 - INFO - Metrics: validity=1.0000, sum_radii=1.9947, target_ratio=0.7570, combined_score=0.7570, eval_time=0.0773
+2026-09-12 00:50:53,228 - INFO - Checkpoint interval reached at iteration 10
+2026-09-12 00:50:53,228 - INFO - Island Status:
+2026-09-12 00:50:53,228 - INFO -  * Island 0: 9 programs, best=0.7683, avg=0.3380, diversity=320.43, gen=10 (best: c0f1b609-a04a-45b0-b0c9-407df69c2957)
+2026-09-12 00:50:53,232 - INFO - Saved database with 9 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_10
+2026-09-12 00:50:53,232 - INFO - Saved best program at checkpoint 10 with metrics: validity=1.0000, sum_radii=2.0245, target_ratio=0.7683, combined_score=0.7683, eval_time=0.0866
+2026-09-12 00:50:53,232 - INFO - Saved checkpoint at iteration 10 to checkpoints/circle_packing_run3/checkpoints/checkpoint_10
+2026-09-12 00:51:51,516 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.490 -> 0.668)
+2026-09-12 00:51:51,516 - INFO - Iteration 11: Program a0777021-bf74-4573-b0e6-6040cb21a43c (parent: cac0ce9c-0f25-4658-93da-dd6149073d42) completed in 294.03s
+2026-09-12 00:51:51,516 - INFO - Metrics: validity=1.0000, sum_radii=1.7604, target_ratio=0.6681, combined_score=0.6681, eval_time=0.0754
+2026-09-12 00:55:27,774 - INFO - Iteration 13: Program 5348a037-9051-4fa4-bc1e-7b1206c817da (parent: 196e4641-1b18-4aec-a4b5-8ce6c27a3683) completed in 216.26s
+2026-09-12 00:55:27,774 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 00:56:43,675 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 2} (fitness: 0.757 -> 0.821)
+2026-09-12 00:56:43,675 - INFO - New best program 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3 replaces c0f1b609-a04a-45b0-b0c9-407df69c2957 (combined_score: 0.7683 → 0.8212, +0.0529)
+2026-09-12 00:56:43,676 - INFO - Iteration 12: Program 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3 (parent: e677b20e-5fcd-4bf2-bfdd-633500ba39e8) completed in 350.44s
+2026-09-12 00:56:43,676 - INFO - Metrics: validity=1.0000, sum_radii=2.1639, target_ratio=0.8212, combined_score=0.8212, eval_time=0.0888
+2026-09-12 00:56:43,676 - INFO - 🌟 New best solution found at iteration 12: 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3
+2026-09-12 00:59:49,332 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.000 -> 0.669)
+2026-09-12 00:59:49,332 - INFO - Iteration 14: Program 52537f43-2e0f-4763-8be7-0f3037f82e67 (parent: e677b20e-5fcd-4bf2-bfdd-633500ba39e8) completed in 261.56s
+2026-09-12 00:59:49,332 - INFO - Metrics: validity=1.0000, sum_radii=1.7637, target_ratio=0.6694, combined_score=0.6694, eval_time=0.0875
+2026-09-12 01:00:41,175 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.668 -> 0.749)
+2026-09-12 01:00:41,176 - INFO - Iteration 15: Program 906ee6ce-1071-4718-a91b-277200a1681c (parent: c0f1b609-a04a-45b0-b0c9-407df69c2957) completed in 237.50s
+2026-09-12 01:00:41,176 - INFO - Metrics: validity=1.0000, sum_radii=1.9731, target_ratio=0.7488, combined_score=0.7488, eval_time=0.0859
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0vg3zch1.py
+Calling run_packing()...
+Error in subprocess: invalid index to scalar variable.
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6ozg0pt7.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp6ozg0pt7.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0vg3zch1.py", line 47, in run_packing
+    centers, radii, sum_radii = construct_packing()
+                                ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0vg3zch1.py", line 24, in construct_packing
+    radii = compute_max_radii(centers)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0vg3zch1.py", line 39, in compute_max_radii
+    if r[i] + r[j] > d[i, j]:
+                     ~^^^^^^
+IndexError: invalid index to scalar variable.
+
+Stage 1 evaluation failed: Program execution failed: invalid index to scalar variable.
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: invalid index to scalar variable.
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprmo0lbci.py
+Calling run_packing()...
+Error in subprocess: index 16 is out of bounds for axis 0 with size 16
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphdgzrf7g.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphdgzrf7g.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprmo0lbci.py", line 46, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprmo0lbci.py", line 35, in construct_packing
+    d = np.hypot(C[i,0] - C[j,0], C[i,1] - C[j,1])
+                          ~^^^^^
+IndexError: index 16 is out of bounds for axis 0 with size 16
+
+Stage 1 evaluation failed: Program execution failed: index 16 is out of bounds for axis 0 with size 16
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 16 is out of bounds for axis 0 with size 16
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyqmhvw70.py
+Calling run_packing()...
+Error in subprocess: index 23 is out of bounds for axis 0 with size 23
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5je2j0ig.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5je2j0ig.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyqmhvw70.py", line 53, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyqmhvw70.py", line 44, in construct_packing
+    d = np.hypot(centers[i][0]-centers[j][0], centers[i][1]-centers[j][1])
+                               ~~~~~~~^^^
+IndexError: index 23 is out of bounds for axis 0 with size 23
+
+Stage 1 evaluation failed: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: index 23 is out of bounds for axis 0 with size 23
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpiqxfd4fj.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.2911144973054112
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp746g3po5.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkc0whqxb.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7604363636363631
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmptie47n5k.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkc0whqxb.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7604363636363631
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpblyh_dng.py.results
+
+Evaluation: valid=True, sum_radii=1.760436, target=2.635, ratio=0.668097, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpneykzxm4.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.2113198074277363
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpib_dlcs1.py.results
+
+Circle 10 has negative radius -0.07600000000000007
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0ro6s15r.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7637495373796552
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp8tr1ga3y.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0ro6s15r.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7637495373796552
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpw643ln0m.py.results
+
+Evaluation: valid=True, sum_radii=1.763750, target=2.635, ratio=0.669355, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0mhpzw0e.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = -3.4404713998998773
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp3wp5c0hp.py.results
+2026-09-12 01:03:42,680 - INFO - Iteration 16: Program 1aa8f896-ec24-4cf8-92bc-eb9886faac00 (parent: fc724708-2682-4cee-9f66-de42513c9e14) completed in 233.35s
+2026-09-12 01:03:42,680 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmkmevvp4.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.3190889834697566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpz9gv_2kt.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpmkmevvp4.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.3190889834697566
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsa9mte7f.py.results
+
+Evaluation: valid=True, sum_radii=1.319089, target=2.635, ratio=0.500603, time=0.07s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsy3l75ei.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 0.8762245931283186
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpgoxbmr5e.py.results
+
+Circle 0 has negative radius -0.11858957413174187
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyex4s1yl.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.02446451988314
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpju2v5wmw.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyex4s1yl.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.02446451988314
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1e4tiu3f.py.results
+
+Evaluation: valid=True, sum_radii=2.024465, target=2.635, ratio=0.768298, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl9uannsm.py
+Calling run_packing()...
+Error in subprocess: name 'sum_radis' is not defined
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpp__d3d17.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpp__d3d17.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpl9uannsm.py", line 39, in run_packing
+    return centers, radii, sum_radis
+                           ^^^^^^^^^
+NameError: name 'sum_radis' is not defined. Did you mean: 'sum_radii'?
+
+Stage 1 evaluation failed: Program execution failed: name 'sum_radis' is not defined
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: name 'sum_radis' is not defined
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnj6917id.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7447302994931884
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpg3nsmgff.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnj6917id.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.7447302994931884
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpf3yyqysw.py.results
+
+Evaluation: valid=True, sum_radii=1.744730, target=2.635, ratio=0.662137, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcy2qfffi.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9947324944714504
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp44eflpta.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcy2qfffi.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9947324944714504
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpfgljhmd0.py.results
+
+Evaluation: valid=True, sum_radii=1.994732, target=2.635, ratio=0.757014, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm7o2pk5v.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.16392789512438
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1ax99nr7.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpm7o2pk5v.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.16392789512438
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo7hfohdg.py.results
+
+Evaluation: valid=True, sum_radii=2.163928, target=2.635, ratio=0.821225, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpk3nbntso.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9731297395252858
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1zvpdngq.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpk3nbntso.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9731297395252858
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphdgm46dp.py.results
+
+Evaluation: valid=True, sum_radii=1.973130, target=2.635, ratio=0.748816, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpne5x6620.py
+Calling run_packing()...
+Error in subprocess: hypot() takes from 2 to 3 positional arguments but 1 was given
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsidcnstj.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsidcnstj.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpne5x6620.py", line 23, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpne5x6620.py", line 18, in construct_packing
+    d_n = np.min([np.hypot(C[i]-C[j]) for j in range(n) if i!=j])
+                  ^^^^^^^^^^^^^^^^^^^
+TypeError: hypot() takes from 2 to 3 positional arguments but 1 was given
+
+Stage 1 evaluation failed: Program execution failed: hypot() takes from 2 to 3 positional arguments but 1 was given
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: hypot() takes from 2 to 3 positional arguments but 1 was given
+2026-09-12 01:03:50,432 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 0, 'diversity': 1}
+2026-09-12 01:03:50,432 - INFO - Island 0 MAP-Elites coverage reached 10.0% (10/100 cells)
+2026-09-12 01:03:50,432 - INFO - Iteration 17: Program d31c74ba-46cc-42bd-bfa3-55bd0bbc777f (parent: 219b085b-9343-40f0-b010-c3d3ff1cf032) completed in 189.25s
+2026-09-12 01:03:50,432 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: hypot() takes from 2 to 3 positional arguments but 1 was given
+2026-09-12 01:06:47,797 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.000 -> 0.825)
+2026-09-12 01:06:47,797 - INFO - New best program 9263b27d-3d5b-4705-9480-b44a6eb617f5 replaces 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3 (combined_score: 0.8212 → 0.8249, +0.0037)
+2026-09-12 01:06:47,797 - INFO - Iteration 18: Program 9263b27d-3d5b-4705-9480-b44a6eb617f5 (parent: 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3) completed in 185.11s
+2026-09-12 01:06:47,797 - INFO - Metrics: validity=1.0000, sum_radii=2.1737, target_ratio=0.8249, combined_score=0.8249, eval_time=0.0897
+2026-09-12 01:06:47,797 - INFO - 🌟 New best solution found at iteration 18: 9263b27d-3d5b-4705-9480-b44a6eb617f5
+2026-09-12 01:09:11,707 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.000 -> 0.733)
+2026-09-12 01:09:11,707 - INFO - Iteration 19: Program f7b10e96-447e-435d-ac3d-0cbde6ae7879 (parent: c0f1b609-a04a-45b0-b0c9-407df69c2957) completed in 321.28s
+2026-09-12 01:09:11,707 - INFO - Metrics: validity=1.0000, sum_radii=1.9318, target_ratio=0.7331, combined_score=0.7331, eval_time=0.0743
+2026-09-12 01:09:14,444 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 1} (fitness: 0.733 -> 0.781)
+2026-09-12 01:09:14,444 - INFO - Iteration 20: Program 194ad195-73e6-4ee1-8376-402eeeab7510 (parent: e677b20e-5fcd-4bf2-bfdd-633500ba39e8) completed in 146.65s
+2026-09-12 01:09:14,444 - INFO - Metrics: validity=1.0000, sum_radii=2.0582, target_ratio=0.7811, combined_score=0.7811, eval_time=0.0454
+2026-09-12 01:09:14,444 - INFO - Checkpoint interval reached at iteration 20
+2026-09-12 01:09:14,444 - INFO - Island Status:
+2026-09-12 01:09:14,444 - INFO -  * Island 0: 12 programs, best=0.8249, avg=0.4700, diversity=315.00, gen=20 (best: 9263b27d-3d5b-4705-9480-b44a6eb617f5)
+2026-09-12 01:09:14,447 - INFO - Saved database with 12 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_20
+2026-09-12 01:09:14,447 - INFO - Saved best program at checkpoint 20 with metrics: validity=1.0000, sum_radii=2.1737, target_ratio=0.8249, combined_score=0.8249, eval_time=0.0897
+2026-09-12 01:09:14,447 - INFO - Saved checkpoint at iteration 20 to checkpoints/circle_packing_run3/checkpoints/checkpoint_20
+2026-09-12 01:11:17,128 - INFO - Iteration 22: Program bf0f49d6-dbf5-4f10-8256-3b556e2f84d6 (parent: 302252ea-d6e0-4c35-9d2f-501251a6179c) completed in 122.69s
+2026-09-12 01:11:17,128 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 01:11:47,701 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 4, 'diversity': 2}
+2026-09-12 01:11:47,701 - INFO - New best program 09b50af7-532f-4e74-b325-5aba7337fb75 replaces 9263b27d-3d5b-4705-9480-b44a6eb617f5 (combined_score: 0.8249 → 0.8531, +0.0282)
+2026-09-12 01:11:47,701 - INFO - Iteration 23: Program 09b50af7-532f-4e74-b325-5aba7337fb75 (parent: 9263b27d-3d5b-4705-9480-b44a6eb617f5) completed in 30.57s
+2026-09-12 01:11:47,701 - INFO - Metrics: validity=1.0000, sum_radii=2.2480, target_ratio=0.8531, combined_score=0.8531, eval_time=0.1109
+2026-09-12 01:11:47,701 - INFO - 🌟 New best solution found at iteration 23: 09b50af7-532f-4e74-b325-5aba7337fb75
+2026-09-12 01:12:46,185 - INFO - Iteration 21: Program ae9fb5ce-2990-4ff9-adde-db608438751d (parent: e677b20e-5fcd-4bf2-bfdd-633500ba39e8) completed in 214.48s
+2026-09-12 01:12:46,185 - INFO - Metrics: validity=1.0000, sum_radii=1.9830, target_ratio=0.7525, combined_score=0.7525, eval_time=0.0840
+2026-09-12 01:15:15,025 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.825 -> 0.829)
+2026-09-12 01:15:15,025 - INFO - Iteration 25: Program fa283c2f-c7a4-4c2a-a9cf-50afbfaa7bcb (parent: 906ee6ce-1071-4718-a91b-277200a1681c) completed in 148.84s
+2026-09-12 01:15:15,025 - INFO - Metrics: validity=1.0000, sum_radii=2.1833, target_ratio=0.8286, combined_score=0.8286, eval_time=0.0901
+2026-09-12 01:15:23,725 - INFO - Iteration 24: Program a33f0fe9-58ba-4817-b79f-bb0113a2004c (parent: 302252ea-d6e0-4c35-9d2f-501251a6179c) completed in 216.02s
+2026-09-12 01:15:23,725 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 01:18:46,934 - INFO - Iteration 26: Program 9c368391-dd4c-4fb2-a8e2-3b706b48ac94 (parent: 52537f43-2e0f-4763-8be7-0f3037f82e67) completed in 211.91s
+2026-09-12 01:18:46,935 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+2026-09-12 01:19:00,784 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.669 -> 0.872)
+2026-09-12 01:19:00,784 - INFO - New best program 66ce1776-1621-42c4-ac44-d510f905732b replaces 09b50af7-532f-4e74-b325-5aba7337fb75 (combined_score: 0.8531 → 0.8722, +0.0191)
+2026-09-12 01:19:00,784 - INFO - Iteration 27: Program 66ce1776-1621-42c4-ac44-d510f905732b (parent: 09b50af7-532f-4e74-b325-5aba7337fb75) completed in 217.07s
+2026-09-12 01:19:00,784 - INFO - Metrics: validity=1.0000, sum_radii=2.2982, target_ratio=0.8722, combined_score=0.8722, eval_time=0.0811
+2026-09-12 01:19:00,784 - INFO - 🌟 New best solution found at iteration 27: 66ce1776-1621-42c4-ac44-d510f905732b
+2026-09-12 01:22:03,580 - INFO - Iteration 29: Program 3b66b636-f4ee-4840-9b67-9a468f62fbfb (parent: 302252ea-d6e0-4c35-9d2f-501251a6179c) completed in 182.80s
+2026-09-12 01:22:03,580 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+2026-09-12 01:22:58,194 - INFO - Iteration 28: Program 7bf5b95d-8524-4ce3-8afe-d88670207f89 (parent: 09b50af7-532f-4e74-b325-5aba7337fb75) completed in 251.26s
+2026-09-12 01:22:58,194 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: operands could not be broadcast together with shapes (1,26,2) (26,2,1) 
+2026-09-12 01:25:08,647 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 2, 'diversity': 0} (fitness: 0.749 -> 0.858)
+2026-09-12 01:25:08,647 - INFO - Iteration 30: Program d47c07a5-7063-4644-9604-dc91044a5419 (parent: a33f0fe9-58ba-4817-b79f-bb0113a2004c) completed in 185.06s
+2026-09-12 01:25:08,647 - INFO - Metrics: validity=1.0000, sum_radii=2.2614, target_ratio=0.8582, combined_score=0.8582, eval_time=0.0890
+2026-09-12 01:25:08,647 - INFO - Checkpoint interval reached at iteration 30
+2026-09-12 01:25:08,648 - INFO - Island Status:
+2026-09-12 01:25:08,648 - INFO -  * Island 0: 19 programs, best=0.8722, avg=0.3980, diversity=322.78, gen=30 (best: 66ce1776-1621-42c4-ac44-d510f905732b)
+2026-09-12 01:25:08,654 - INFO - Saved database with 19 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_30
+2026-09-12 01:25:08,654 - INFO - Saved best program at checkpoint 30 with metrics: validity=1.0000, sum_radii=2.2982, target_ratio=0.8722, combined_score=0.8722, eval_time=0.0811
+2026-09-12 01:25:08,654 - INFO - Saved checkpoint at iteration 30 to checkpoints/circle_packing_run3/checkpoints/checkpoint_30
+2026-09-12 01:26:13,924 - INFO - Iteration 31: Program 5eea40ac-4e59-463b-a16a-eaf12dbead0e (parent: fa283c2f-c7a4-4c2a-a9cf-50afbfaa7bcb) completed in 195.72s
+2026-09-12 01:26:13,924 - INFO - Metrics: validity=1.0000, sum_radii=2.1541, target_ratio=0.8175, combined_score=0.8175, eval_time=0.0922
+2026-09-12 01:27:22,451 - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 3}
+2026-09-12 01:27:22,451 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:27:22,451 - INFO - Population size after cleanup: 20
+2026-09-12 01:27:22,451 - INFO - Iteration 32: Program de0a62ea-0a19-42e5-9c01-8ce3301cb33a (parent: 66ce1776-1621-42c4-ac44-d510f905732b) completed in 133.80s
+2026-09-12 01:27:22,451 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 01:30:01,607 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.829 -> 0.853)
+2026-09-12 01:30:01,607 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:30:01,607 - INFO - Population size after cleanup: 20
+2026-09-12 01:30:01,607 - INFO - Iteration 34: Program 013126d9-b8fe-47ff-8281-2b295f3899b8 (parent: ae9fb5ce-2990-4ff9-adde-db608438751d) completed in 159.16s
+2026-09-12 01:30:01,607 - INFO - Metrics: validity=1.0000, sum_radii=2.2480, target_ratio=0.8531, combined_score=0.8531, eval_time=0.0877
+2026-09-12 01:30:54,443 - INFO - Iteration 33: Program 90874e27-ae0e-449a-bc83-76043a8569bb (parent: c0f1b609-a04a-45b0-b0c9-407df69c2957) completed in 280.52s
+2026-09-12 01:30:54,443 - INFO - Metrics: validity=1.0000, sum_radii=2.0640, target_ratio=0.7833, combined_score=0.7833, eval_time=0.3189
+
+Circle 1 has negative radius -0.08291706653907593
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpko86ftz8.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.173717830713254
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1t1_6dir.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpko86ftz8.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.173717830713254
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7hlpkqfz.py.results
+
+Evaluation: valid=True, sum_radii=2.173718, target=2.635, ratio=0.824940, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprcytlol7.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.058249173518417
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpd_lhiby7.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmprcytlol7.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.058249173518417
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp5uybvfqo.py.results
+
+Evaluation: valid=True, sum_radii=2.058249, target=2.635, ratio=0.781119, time=0.05s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9fkwhhi8.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = -0.48033522433077835
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpvrmx5b8f.py.results
+
+Circle 0 has negative radius -0.23208965343808666
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqd0a0j7b.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2479833811557626
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpp0r6hx5o.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqd0a0j7b.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2479833811557626
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0tosp1et.py.results
+
+Evaluation: valid=True, sum_radii=2.247983, target=2.635, ratio=0.853125, time=0.11s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpipd48zrr.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.843322530319346
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_87c7il5.py.results
+
+Circle 0 has negative radius -0.07600000000000007
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcooyxm6z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2981998767107212
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpadasp13e.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpcooyxm6z.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2981998767107212
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp26u_t4qy.py.results
+
+Evaluation: valid=True, sum_radii=2.298200, target=2.635, ratio=0.872182, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpngd2c7q9.py
+Calling run_packing()...
+Error in subprocess: 'numpy.ndarray' object has no attribute 'extend'
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7985u4du.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7985u4du.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpngd2c7q9.py", line 30, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpngd2c7q9.py", line 18, in construct_packing
+    C.extend([[x, ys[i]] for x in xs])
+    ^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'extend'
+
+Stage 1 evaluation failed: Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp2rpihpxm.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2613723537642043
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpzr51mt57.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp2rpihpxm.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2613723537642043
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpg27joawp.py.results
+
+Evaluation: valid=True, sum_radii=2.261372, target=2.635, ratio=0.858206, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpkmo4pld9.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.165184062170061
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpc6jfhv42.py.results
+
+Circle 11 has negative radius -0.008513333333333373
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0ll9cvgn.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2479833811557626
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp_ogohi5h.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp0ll9cvgn.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2479833811557626
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9271qtqp.py.results
+
+Evaluation: valid=True, sum_radii=2.247983, target=2.635, ratio=0.853125, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp7za1le32.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.2257531156515395
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpikacwpcq.py.results
+2026-09-12 01:34:11,809 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:34:11,809 - INFO - Population size after cleanup: 20
+2026-09-12 01:34:11,810 - INFO - Iteration 35: Program c7940c7f-c57e-4e83-a43f-9f3c16b3512b (parent: 6afeced9-b0cb-47db-a071-f4d6e7b1f6a3) completed in 250.20s
+2026-09-12 01:34:11,810 - INFO - Metrics: validity=1.0000, sum_radii=2.2258, target_ratio=0.8447, combined_score=0.8447, eval_time=0.0865
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpe76mx7mw.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9318375790335551
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpw6aai0a4.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpe76mx7mw.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9318375790335551
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpd52s1y10.py.results
+
+Evaluation: valid=True, sum_radii=1.931838, target=2.635, ratio=0.733145, time=0.07s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpy9ab2grz.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9829667602666594
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxpht1c6i.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpy9ab2grz.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 1.9829667602666594
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpsvh3k72m.py.results
+
+Evaluation: valid=True, sum_radii=1.982967, target=2.635, ratio=0.752549, time=0.08s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo7c7feft.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.183331487661598
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp76_pgxxp.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpo7c7feft.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.183331487661598
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpxkjy9dx7.py.results
+
+Evaluation: valid=True, sum_radii=2.183331, target=2.635, ratio=0.828589, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpafifxu27.py
+Calling run_packing()...
+Error in subprocess: 'numpy.ndarray' object has no attribute 'extend'
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyu7ivmdp.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpyu7ivmdp.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpafifxu27.py", line 23, in run_packing
+    def run_packing(): return construct_packing()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpafifxu27.py", line 14, in construct_packing
+    C.extend([[x,y] for x in xs])
+    ^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'extend'
+
+Stage 1 evaluation failed: Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: 'numpy.ndarray' object has no attribute 'extend'
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpeuwqxpdy.py
+Calling run_packing()...
+Error in subprocess: operands could not be broadcast together with shapes (1,26,2) (26,2,1) 
+Error saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa3pic674.py.results
+
+Subprocess stderr: Traceback (most recent call last):
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpa3pic674.py", line 23, in <module>
+    centers, radii, sum_radii = program.run_packing()
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpeuwqxpdy.py", line 37, in run_packing
+    return construct_packing()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpeuwqxpdy.py", line 23, in construct_packing
+    d = np.sqrt(((C[None,:,:]-C[:,:,None])**2).sum(axis=2))
+                  ~~~~~~~~~~~^~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (1,26,2) (26,2,1) 
+
+Stage 1 evaluation failed: Program execution failed: operands could not be broadcast together with shapes (1,26,2) (26,2,1) 
+Traceback (most recent call last):
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 288, in evaluate_stage1
+    centers, radii, sum_radii = run_with_timeout(program_path, timeout_seconds=600)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/li/autoserv/agents/vendor/openevolve/examples/circle_packing/evaluator.py", line 166, in run_with_timeout
+    raise RuntimeError(f"Program execution failed: {results['error']}")
+RuntimeError: Program execution failed: operands could not be broadcast together with shapes (1,26,2) (26,2,1) 
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp113t5tni.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.154122888992257
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpx9avjs7u.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp113t5tni.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.154122888992257
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp1afh3le5.py.results
+
+Evaluation: valid=True, sum_radii=2.154123, target=2.635, ratio=0.817504, time=0.09s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphwbedp52.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.0640003700962746
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpt1kaq3qm.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmphwbedp52.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.0640003700962746
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp9z0er9wl.py.results
+
+Evaluation: valid=True, sum_radii=2.064000, target=2.635, ratio=0.783302, time=0.32s
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp53dttui2.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.26133543367706
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpqynjrr_u.py.results
+
+Subprocess stdout: Running in subprocess, Python version: 3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]
+Program path: /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmp53dttui2.py
+Calling run_packing()...
+run_packing() returned successfully: sum_radii = 2.26133543367706
+Results saved to /var/folders/tb/j_3671nx5wng9q_6l05nh7pr0000gn/T/tmpnmbpb9z9.py.results
+2026-09-12 01:34:41,035 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:34:41,035 - INFO - Population size after cleanup: 20
+2026-09-12 01:34:41,035 - INFO - Iteration 36: Program ffa97f45-9d52-4ab2-abde-b4f6e007d2ba (parent: a33f0fe9-58ba-4817-b79f-bb0113a2004c) completed in 226.59s
+2026-09-12 01:34:41,035 - INFO - Metrics: validity=1.0000, sum_radii=2.2613, target_ratio=0.8582, combined_score=0.8582, eval_time=0.0952
+2026-09-12 01:37:09,752 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.853 -> 0.858)
+2026-09-12 01:37:09,752 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:37:09,753 - INFO - Population size after cleanup: 20
+2026-09-12 01:37:09,753 - INFO - Iteration 37: Program b257b3bf-1db8-4eba-a3fa-cf088ac57102 (parent: 194ad195-73e6-4ee1-8376-402eeeab7510) completed in 177.95s
+2026-09-12 01:37:09,753 - INFO - Metrics: validity=1.0000, sum_radii=2.2614, target_ratio=0.8582, combined_score=0.8582, eval_time=0.0874
+2026-09-12 01:38:24,502 - INFO - Iteration 38: Program e816f92f-f6a8-44fa-9037-37fb4242452d (parent: d47c07a5-7063-4644-9604-dc91044a5419) completed in 223.46s
+2026-09-12 01:38:24,502 - INFO - Metrics: validity=0.0000, sum_radii=0.0000, target_ratio=0.0000, combined_score=0.0000
+2026-09-12 01:40:01,691 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.858 -> 0.868)
+2026-09-12 01:40:01,691 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:40:01,692 - INFO - Population size after cleanup: 20
+2026-09-12 01:40:01,692 - INFO - Iteration 39: Program a462a4a4-db4a-4fed-a777-6fc006e8cebd (parent: 9c368391-dd4c-4fb2-a8e2-3b706b48ac94) completed in 171.94s
+2026-09-12 01:40:01,692 - INFO - Metrics: validity=1.0000, sum_radii=2.2861, target_ratio=0.8676, combined_score=0.8676, eval_time=0.0905
+2026-09-12 01:40:19,830 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 1, 'diversity': 0} (fitness: 0.872 -> 0.879)
+2026-09-12 01:40:19,830 - INFO - New best program 755b9c80-a8ec-4d31-9e3e-2a64604fd51b replaces 66ce1776-1621-42c4-ac44-d510f905732b (combined_score: 0.8722 → 0.8785, +0.0064)
+2026-09-12 01:40:19,830 - INFO - Iteration 40: Program 755b9c80-a8ec-4d31-9e3e-2a64604fd51b (parent: 194ad195-73e6-4ee1-8376-402eeeab7510) completed in 115.34s
+2026-09-12 01:40:19,830 - INFO - Metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0989
+2026-09-12 01:40:19,830 - INFO - 🌟 New best solution found at iteration 40: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b
+2026-09-12 01:40:19,830 - INFO - Checkpoint interval reached at iteration 40
+2026-09-12 01:40:19,831 - INFO - Island Status:
+2026-09-12 01:40:19,831 - INFO -  * Island 0: 19 programs, best=0.8785, avg=0.5742, diversity=409.12, gen=40 (best: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b)
+2026-09-12 01:40:19,839 - INFO - Saved database with 19 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_40
+2026-09-12 01:40:19,839 - INFO - Saved best program at checkpoint 40 with metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0989
+2026-09-12 01:40:19,839 - INFO - Saved checkpoint at iteration 40 to checkpoints/circle_packing_run3/checkpoints/checkpoint_40
+2026-09-12 01:42:04,950 - INFO - Iteration 41: Program 522f93ae-d62d-4b33-bc8f-d5abfbb4f02a (parent: 194ad195-73e6-4ee1-8376-402eeeab7510) completed in 123.26s
+2026-09-12 01:42:04,950 - INFO - Metrics: validity=1.0000, sum_radii=2.1871, target_ratio=0.8300, combined_score=0.8300, eval_time=0.0892
+2026-09-12 01:43:09,853 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:43:09,853 - INFO - Population size after cleanup: 20
+2026-09-12 01:43:09,853 - INFO - Iteration 42: Program b96eec0f-b6ba-4019-bec5-0cf433f66968 (parent: de0a62ea-0a19-42e5-9c01-8ce3301cb33a) completed in 170.02s
+2026-09-12 01:43:09,853 - INFO - Metrics: validity=0.0000, combined_score=0.0000, error=Program execution failed: operands could not be broadcast together with shapes (26,) (0,) 
+2026-09-12 01:44:23,047 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:44:23,048 - INFO - Population size after cleanup: 20
+2026-09-12 01:44:23,048 - INFO - Iteration 43: Program d36d8c8b-6b30-4dcd-bf33-920e03ac5bfe (parent: c7940c7f-c57e-4e83-a43f-9f3c16b3512b) completed in 138.09s
+2026-09-12 01:44:23,048 - INFO - Metrics: validity=1.0000, sum_radii=2.2311, target_ratio=0.8467, combined_score=0.8467, eval_time=0.1270
+2026-09-12 01:45:07,979 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:45:07,979 - INFO - Population size after cleanup: 20
+2026-09-12 01:45:07,979 - INFO - Iteration 44: Program afef1b31-7780-4136-9fd9-b1add5708e85 (parent: c0f1b609-a04a-45b0-b0c9-407df69c2957) completed in 118.13s
+2026-09-12 01:45:07,979 - INFO - Metrics: validity=1.0000, sum_radii=2.2912, target_ratio=0.8695, combined_score=0.8695, eval_time=0.1171
+2026-09-12 01:45:47,544 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.868 -> 0.876)
+2026-09-12 01:45:47,545 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:45:47,545 - INFO - Population size after cleanup: 20
+2026-09-12 01:45:47,545 - INFO - Iteration 46: Program a75ee411-345e-4f3a-995d-31234d776822 (parent: 522f93ae-d62d-4b33-bc8f-d5abfbb4f02a) completed in 39.56s
+2026-09-12 01:45:47,545 - INFO - Metrics: validity=1.0000, sum_radii=2.3089, target_ratio=0.8763, combined_score=0.8763, eval_time=0.1033
+2026-09-12 01:47:11,539 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.876 -> 0.877)
+2026-09-12 01:47:11,540 - INFO - Iteration 45: Program 2ade4ac1-1af6-48ef-97b0-946a57ab25a7 (parent: 09b50af7-532f-4e74-b325-5aba7337fb75) completed in 168.48s
+2026-09-12 01:47:11,540 - INFO - Metrics: validity=1.0000, sum_radii=2.3119, target_ratio=0.8774, combined_score=0.8774, eval_time=0.1091
+2026-09-12 01:48:45,483 - INFO - Iteration 47: Program befd0fab-a141-48b7-a553-c4644bd233b8 (parent: 522f93ae-d62d-4b33-bc8f-d5abfbb4f02a) completed in 177.94s
+2026-09-12 01:48:45,483 - INFO - Metrics: validity=1.0000, sum_radii=2.2711, target_ratio=0.8619, combined_score=0.8619, eval_time=0.0966
+2026-09-12 01:49:08,430 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:49:08,430 - INFO - Population size after cleanup: 20
+2026-09-12 01:49:08,430 - INFO - Iteration 48: Program a22c74a4-930c-4278-b0ba-16be22db24ec (parent: 194ad195-73e6-4ee1-8376-402eeeab7510) completed in 116.89s
+2026-09-12 01:49:08,430 - INFO - Metrics: validity=1.0000, sum_radii=2.2352, target_ratio=0.8483, combined_score=0.8483, eval_time=0.0840
+2026-09-12 01:52:10,704 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:52:10,704 - INFO - Population size after cleanup: 20
+2026-09-12 01:52:10,704 - INFO - Iteration 50: Program 13c3fc0b-6b5d-45ea-ab49-29a520b62e36 (parent: 2ade4ac1-1af6-48ef-97b0-946a57ab25a7) completed in 182.27s
+2026-09-12 01:52:10,704 - INFO - Metrics: validity=1.0000, sum_radii=2.0924, target_ratio=0.7941, combined_score=0.7941, eval_time=0.1425
+2026-09-12 01:52:10,704 - INFO - Checkpoint interval reached at iteration 50
+2026-09-12 01:52:10,705 - INFO - Island Status:
+2026-09-12 01:52:10,705 - INFO -  * Island 0: 20 programs, best=0.8785, avg=0.6809, diversity=391.68, gen=49 (best: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b)
+2026-09-12 01:52:10,710 - INFO - Saved database with 20 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_50
+2026-09-12 01:52:10,710 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0989
+2026-09-12 01:52:10,710 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing_run3/checkpoints/checkpoint_50
+2026-09-12 01:52:15,708 - INFO - Island 0 MAP-Elites cell improved: {'complexity': 0, 'diversity': 0} (fitness: 0.877 -> 0.879)
+2026-09-12 01:52:15,709 - INFO - Population size (21) exceeds limit (20), removing 1 programs
+2026-09-12 01:52:15,709 - INFO - Population size after cleanup: 20
+2026-09-12 01:52:15,709 - INFO - Performing migration at iteration 49
+2026-09-12 01:52:15,709 - INFO - Island Status:
+2026-09-12 01:52:15,709 - INFO -  * Island 0: 19 programs, best=0.8785, avg=0.6750, diversity=419.65, gen=50 (best: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b)
+2026-09-12 01:52:15,709 - INFO - Iteration 49: Program b77e3862-4e6f-4ca4-8860-31ddd09bd2d6 (parent: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b) completed in 210.22s
+2026-09-12 01:52:15,709 - INFO - Metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0812
+2026-09-12 01:52:15,709 - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-09-12 01:52:15,714 - INFO - Saved database with 19 programs to checkpoints/circle_packing_run3/checkpoints/checkpoint_50
+2026-09-12 01:52:15,714 - INFO - Saved best program at checkpoint 50 with metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0989
+2026-09-12 01:52:15,714 - INFO - Saved checkpoint at iteration 50 to checkpoints/circle_packing_run3/checkpoints/checkpoint_50
+2026-09-12 01:52:15,720 - INFO - Stopped process pool
+2026-09-12 01:52:15,720 - INFO - Using tracked best program: 755b9c80-a8ec-4d31-9e3e-2a64604fd51b
+2026-09-12 01:52:15,720 - INFO - Evolution complete. Best program has metrics: validity=1.0000, sum_radii=2.3149, target_ratio=0.8785, combined_score=0.8785, eval_time=0.0989
+2026-09-12 01:52:15,720 - INFO - Saved best program to checkpoints/circle_packing_run3/best/best_program.py with program info to checkpoints/circle_packing_run3/best/best_program_info.json
+
+Evolution complete!
+Best program metrics:
+  validity: 1.0000
+  sum_radii: 2.3149
+  target_ratio: 0.8785
+  combined_score: 0.8785
+  eval_time: 0.0989
+
+Latest checkpoint saved at: checkpoints/circle_packing_run3/checkpoints/checkpoint_50
+To resume, use: --checkpoint checkpoints/circle_packing_run3/checkpoints/checkpoint_50

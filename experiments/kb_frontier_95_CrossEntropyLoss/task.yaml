@@ -1,0 +1,21 @@
+# kb_frontier_95_CrossEntropyLoss — P2 frontier ladder stage (rank 5):
+# seed the search loop at the L1 pass@1 WINNER (2.12x, cand p50 2.362 ms,
+# quoted from experiments/kernelbench_l1/results/l1_run.json) and test
+# whether iterative search pushes beyond single-shot. Shapes verbatim from
+# the upstream get_inputs: batch_size=32768, num_classes=4096. The task's
+# second input (int targets) is materialized deterministically from a
+# fixed-seed CPU generator inside BOTH task.py and reference.py (the
+# harness contract passes a single tensor); the identical derivation in
+# the immutable reference pins it against tampering.
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[32768, 4096]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/kb_frontier_95_CrossEntropyLoss/task.py"]
+  forbidden_patterns: []

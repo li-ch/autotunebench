@@ -1,0 +1,28 @@
+# Engine pins (spec §7: submodule pin + image built once then frozen).
+# digest is filled per box after first pull/build; monthly rebase policy
+# starts from the most fragile platform first.
+vllm:
+  version: v0.29.0
+  commit: 98dff2a81d747d1dba01a47f939f48c3526d4206
+  source: official-image        # official-image | source-build
+  image: vllm/vllm-openai:v0.29.0
+  local_tag: ar-engine:vllm
+  digest: sha256:785fd756b4ae1cacda7612cb859dbf227330e8ced9a6fdea42e9379128bebce0  # both boxes, 2026-09-11
+sglang:
+  version: v0.5.19
+  commit: 0bcd822377da7b5718e674eaf9c870d349424dd1
+  source: official-image        # lmsysorg/sglang Docker Hub, arm64; relayed via Mac mirrors
+  image: lmsysorg/sglang:v0.5.19
+  local_tag: ar-engine:sglang
+  digest: sha256:4183465428fbda06090c0b50fc909a3b3ba24beed8365b366679722508e3981e  # both boxes, 2026-09-12; registry index sha256:d6e7288...
+base: nvcr.io/nvidia/pytorch:25.09-py3
+
+# Candidate/sandbox image (kernel benches + NCU profiling). Locally built
+# per box; DIVERGENT between boxes (2026-09-14, H1): spark-1's is the
+# reference — P3-probed for FULL-ASI, used by every Phase-4/5 run —
+# spark-2's differs and the box is now reserved (AD6), so no rebuild is
+# planned there; kernel work stays on spark-1.
+candidate_image:
+  local_tag: ar-candidate:latest
+  digest_spark1: sha256:a33177def7a99043b0eb1bf2c911ec5246442c2ed8163cab1a4de456df43c02b
+  digest_spark2: sha256:77182ff20708120bb1816eca9535d8f90b93eecbd905273b5cccdfeb3bb155c5  # divergent, uninspected

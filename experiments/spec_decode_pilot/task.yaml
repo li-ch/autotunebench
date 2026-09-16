@@ -1,0 +1,26 @@
+# spec_decode_pilot (spec M1 / T13): discrete-continuous search over
+# speculative-decoding + scheduling knobs on vLLM v0.29 (GB10).
+# v0.29 flags: --spec-method, --spec-model, --spec-tokens (the design doc's
+# --speculative-num-steps etc. do not exist as CLI flags at this pin).
+model: Qwen/Qwen2.5-7B-Instruct
+draft_model: Qwen/Qwen2.5-0.5B-Instruct
+base_flags:
+  --max-model-len: "4096"
+  --gpu-memory-utilization: "0.85"
+  --port: "8299"
+search_space:
+  # draft_model is EXCLUDED: Qwen2.5-7B vocab=152064 vs 0.5B draft vocab=151936 —
+  # vLLM v0.29 hard-rejects mismatched vocabularies. No Qwen2.5 small draft
+  # matches the 7B target (0.5B/1.5B are all 151936). ngram (prompt-lookup)
+  # needs no draft model and covers the speculative axis.
+  spec_method: [none, ngram]
+  spec_tokens: [2, 3, 4, 5, 6, 8]     # ignored when spec_method == none
+  max_num_seqs: [16, 32, 64, 128]
+workload_file: workload/visible.jsonl
+heldout_staged_at: ~/eval/spec_decode_pilot/heldout.jsonl   # box-side only, never in git
+seeds: [101, 202]
+workload: {requests: 16, prompt_tokens: 256, max_tokens: 48}
+modification_surface:                  # task-local surface for G1
+  whitelist_globs: ["experiments/spec_decode_pilot/launch_config.yaml"]
+  forbidden_patterns: []
+configs: []                            # configs come from candidate launch_config.yaml

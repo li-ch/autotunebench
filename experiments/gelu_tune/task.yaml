@@ -1,0 +1,14 @@
+# gelu_tune — Phase 4 session 7 integration task (fresh task id; the
+# cd680a7 guard must never see this one saturated).
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[64, 4096], [256, 4096], [1024, 4096], [4096, 4096], [16384, 4096]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/gelu_tune/task.py"]
+  forbidden_patterns: []

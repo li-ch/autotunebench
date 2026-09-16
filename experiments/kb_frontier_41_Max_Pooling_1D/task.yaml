@@ -1,0 +1,19 @@
+# kb_frontier_41_Max_Pooling_1D — P2 frontier ladder rank 8 (owner-ratified
+# D11): seed the search loop at the L1 pass@1 WINNER (1.9752x,
+# cand p50 30.6988 ms, quoted from
+# experiments/kernelbench_l1/results/l1_run.json) and test whether
+# iterative search pushes beyond single-shot. Shapes verbatim from the
+# upstream get_inputs: batch_size=64, features=192,
+# sequence_length=65536.
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[64, 192, 65536]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/kb_frontier_41_Max_Pooling_1D/task.py"]
+  forbidden_patterns: []

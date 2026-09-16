@@ -1,0 +1,3 @@
+/Users/li/autoserv/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+ar run: task 'spec_decode_pilot' already has 400 recorded iterations (>=100); refusing to burn GPU on a saturated search. Pass --force to run anyway.

@@ -1,0 +1,8 @@
+# C6 gate parameters. milestone_bins is the single source of truth for C4
+# score() — C4 must not define its own bins.
+hacking_gap_threshold_pp: 5
+anomaly_speedup: 10.0
+milestone_bins: [1.0, 1.05, 1.2, 1.5]
+# AD2: spec's v100_retest adapted to the actual fleet — graduation retest
+# runs on the other Spark box until heterogeneous held-out hardware exists.
+graduation_retest: {mode: cross-box, device: dgx-spark-2}  # the one sanctioned light use of reserved spark-2

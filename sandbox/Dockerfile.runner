@@ -1,0 +1,10 @@
+# C2 runner daemon image (appendix A gpu-sandbox service). The daemon spawns
+# sibling candidate containers via the mounted docker socket; candidates
+# themselves never run in this image.
+FROM python:3.12-slim
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends git docker.io openssh-client \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY sandbox/runner.py /app/sandbox/runner.py
+CMD ["python3", "-m", "sandbox.runner"]

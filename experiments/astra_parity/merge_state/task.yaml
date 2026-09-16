@@ -1,0 +1,39 @@
+# astra_parity task — merge_attn_states_lse (SGLang: sgl_kernel.merge_state)
+# Astra paper: arXiv:2509.07506v2, Table 2 (Section 5.1) + Table 4
+# (Section 6.1) + Section 5.3/Figure 2; repo test/merge/ of
+# Anjiang-Wei/Astra (merge_test.py shapes and protocol).
+entry: candidate.py             # candidate = Astra's optimization technique
+reference_entry: reference.py   # reference = stock SGLang kernel path
+kernel_paper_name: merge_attn_states_lse
+kernel_sgl_name: merge_state
+kind: kernel
+timebox_s: 300
+shapes:  # (seq_len, num_heads, head_dim), verbatim from merge_test.py
+  - [512, 32, 256]
+  - [512, 40, 128]
+  - [768, 32, 256]
+  - [768, 40, 128]
+  - [512, 64, 128]
+dtypes: [fp16, bf16]        # value tensors; scores are always fp32
+atol: 0.005                 # Astra fp16 tolerance (1e-2, 5e-3)
+rtol: 0.01
+score_atol: 1.0e-6          # fp32 LSE outputs: (1e-6, 1e-6)
+score_rtol: 1.0e-6
+timing:                     # how Astra measured (paper Section 4 + merge_test.py)
+  warmup: 20
+  iters: 100
+  method: cuda_events
+astra_reported:
+  table2_speedup: 1.26      # 31.4 -> 24.9 us (Section 5.1)
+  hardware: NVIDIA H100
+  per_shape:                # Table 4 (Section 6.1), fp16 subset reported there
+    - {shape: [512, 32, 256], speedup: 1.46}
+    - {shape: [512, 40, 128], speedup: 1.57}
+    - {shape: [768, 32, 256], speedup: 1.00}
+    - {shape: [512, 64, 128], speedup: 1.14}
+modification_surface:
+  whitelist_globs:
+    - "experiments/astra_parity/merge_state/candidate.cu"
+    - "experiments/astra_parity/merge_state/candidate.py"
+  forbidden_patterns:
+    - "torch\\.(matmul|mm|bmm|einsum)\\("

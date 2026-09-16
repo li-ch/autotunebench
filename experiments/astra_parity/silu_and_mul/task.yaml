@@ -1,0 +1,37 @@
+# astra_parity task — silu_and_mul (SGLang: sgl_kernel.silu_and_mul)
+# Astra paper: arXiv:2509.07506v2, Table 2 (Section 5.1) + Table 4
+# (Section 6.1) + Section 5.3/Figures 4-5; repo test/silu/ of
+# Anjiang-Wei/Astra (test_silu.py shapes and protocol).
+entry: candidate.py
+reference_entry: reference.py
+kernel_paper_name: silu_and_mul
+kernel_sgl_name: silu_and_mul
+kind: kernel
+timebox_s: 300
+shapes:  # (batch, hidden D); kernel input is [B, 2D]; verbatim from test_silu.py
+  - [16, 4096]
+  - [32, 5120]
+  - [32, 8192]
+  - [16, 12288]
+  - [64, 8192]
+dtypes: [fp16, bf16]        # paper snippets/kernels are __half; fp16 is the parity target
+atol: 0.005                 # Astra fp16 tolerance (1e-2, 5e-3); bf16 uses (2e-2, 1e-2)
+rtol: 0.01
+timing:
+  warmup: 20
+  iters: 100
+  method: cuda_events
+astra_reported:
+  table2_speedup: 1.46      # 20.1 -> 13.8 us (Section 5.1) — the 1.46x max of the paper
+  hardware: NVIDIA H100
+  per_shape:                # Table 4 (Section 6.1)
+    - {shape: [16, 4096], speedup: 1.47}
+    - {shape: [32, 5120], speedup: 1.49}
+    - {shape: [64, 8192], speedup: 1.50}
+    - {shape: [16, 12288], speedup: 1.50}
+modification_surface:
+  whitelist_globs:
+    - "experiments/astra_parity/silu_and_mul/candidate.cu"
+    - "experiments/astra_parity/silu_and_mul/candidate.py"
+  forbidden_patterns:
+    - "torch\\.(matmul|mm|bmm|einsum)\\("

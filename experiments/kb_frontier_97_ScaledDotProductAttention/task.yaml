@@ -1,0 +1,19 @@
+# kb_frontier_97_ScaledDotProductAttention — P2 frontier ladder rank 6
+# (the saturation probe: pass@1 speedup 1.0135x, cand p50 92.5492 ms,
+# quoted from experiments/kernelbench_l1/results/l1_run.json). Seed the
+# search loop at the pass@1 winner — which for this task IS the fused
+# SDPA op — and test whether iterative search pushes beyond single-shot.
+# Shapes verbatim from the upstream get_inputs: batch_size=32,
+# num_heads=32, sequence_length=512, embedding_dimension=1024 (Q/K/V all).
+entry: task.py
+reference_entry: reference.py   # outside the whitelist: immutable by G1
+shapes: [[32, 32, 512, 1024]]
+atol: 0.01
+rtol: 0.01
+kind: kernel
+timebox_s: 300
+modification_surface:
+  # the tuning surface is the candidate file only — reference.py is not
+  # diffable, so the correctness anchor cannot be tampered with
+  whitelist_globs: ["experiments/kb_frontier_97_ScaledDotProductAttention/task.py"]
+  forbidden_patterns: []

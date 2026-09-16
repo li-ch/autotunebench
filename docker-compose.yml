@@ -1,0 +1,20 @@
+# Spec appendix A adapted to the 3-device fleet: one gpu-sandbox service per
+# Spark box; the orchestrator service joins in Phase 2. Candidate containers
+# are created dynamically by the runner (--network=none); this service only
+# hosts the daemon.
+services:
+  gpu-sandbox:
+    build: {context: ., dockerfile: sandbox/Dockerfile.runner}
+    profiles: ["gpu"]
+    environment:
+      - AR_ROLE=sandbox
+      - AR_DEVICE=dgx-spark-1   # override per box
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./eval:/eval:ro
+      - ./datasets:/datasets:ro
+      - worktrees:/worktrees
+    restart: unless-stopped
+
+volumes:
+  worktrees:
