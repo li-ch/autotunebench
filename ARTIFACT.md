@@ -27,7 +27,9 @@ here; figure scripts embed the same values with provenance comments.
 
 ```bash
 uv sync
-pytest                                   # 329 tests; no GPU required
+pytest                                   # 329 tests; no GPU required (MLX
+                                          # tests need Apple Silicon, skip
+                                          # elsewhere)
 python figs/plot_cand_kb_distribution.py # reads kernelbench_l1/results/l1_run.json
 ```
 

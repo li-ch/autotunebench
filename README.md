@@ -57,7 +57,8 @@ Execution uses container images, digest-pinned in `config/engines.yaml`.
 
 ```bash
 uv sync                      # or: pip install -e .
-pytest                       # full suite (no GPU needed)
+pytest                       # 329 tests, no GPU needed (15 MLX-path tests
+                             # need Apple Silicon; they skip elsewhere)
 ```
 
 Running a loop requires a compute box reachable over SSH (the controller runs

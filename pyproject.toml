@@ -8,7 +8,9 @@ dependencies = ["pyyaml>=6", "jsonschema>=4", "ar-orchestrator"]
 ar-orchestrator = { workspace = true }
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.6", "pytest-timeout>=2", "torch>=2"]
+dev = ["pytest>=8", "ruff>=0.6", "pytest-timeout>=2", "torch>=2",
+    # held-out MLX path (Mac arm64 only; tests importorskip elsewhere)
+    "mlx==0.32.2; sys_platform == 'darwin' and platform_machine == 'arm64'"]
 
 [tool.uv.workspace]
 members = ["orchestrator", "sandbox", "harness", "asi", "router", "gates", "pdb"]
